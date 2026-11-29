@@ -45,10 +45,10 @@ google_play:
 # env to "production", the live client-side token (live_...) and the live account's price ids. The token is meant to
 # be public (it only opens checkouts); never put an API key or webhook secret here.
 paddle:
-  env: sandbox
-  token: test_86a4c8c2cc44609a5b472711e5d
+  env: production
+  token: live_f698b5e4f9777f0cddf81664323
   prices:
-    pro: pri_01m8h8wdtt0ezaczg1q3n50py6
-    education: pri_01m8h9p0eh56ccvsxej3v8stm2
-    trust: pri_01m8h9r9a9nzfyvjcb0v95mhsj
-    extra_school: pri_01m8h9t36132jy7jy2npfhm8na
+    pro: pri_01m8mjw9a0z5hypj8nz7b2ahes
+    education: pri_01m8mk2xpnkryqt698nrsrjezy
+    trust: pri_01m8mk6y0mpwh2tqxh8v6j8m36
+    extra_school: pri_01m8mka6s17f8j6jz1hgw0hq9c

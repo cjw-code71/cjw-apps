@@ -18,7 +18,8 @@ edition you want (Pro, Education or Education Trust), sent to you straight
 away.
 
 <p><a class="btn" href="{{ site.key_service }}/download/itam">Download ITAM 2.9.0 (ZIP, about 21 MB)</a>
-<a class="btn ghost" href="demo.html">Get a free 30-day demo key</a></p>
+<a class="btn ghost" href="demo.html">Get a free 30-day demo key</a>
+{% if site.paddle.env == "production" %}<a class="btn ghost" href="buy.html">Buy a licence key</a>{% endif %}</p>
 
 <p style="color:var(--muted)">For Windows 10 and 11. Extract the ZIP to a folder (for example
 C:\Apps\ITAM) and double-click CJW_Apps_ITAM.exe. If Windows shows "Windows protected your PC",
@@ -56,7 +57,7 @@ schools £549.
   Education or Education Trust), emailed to you straight away. One for
   each person and organisation. Try it on your own system before you buy
   the yearly licence.
-- **Paid editions:** a yearly key, with an invoice. Enter it in ITAM's
+- **Paid editions:** a yearly key, with an invoice{% if site.paddle.env == "production" %}: [buy it here](buy.html) and it is emailed to you a few minutes after you pay{% endif %}. Enter it in ITAM's
   About page: the features switch on at once, with no reinstall and no
   data to move.
 - **Upgrading:** a new key replaces the old one, with credit for the
