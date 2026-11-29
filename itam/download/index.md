@@ -25,7 +25,7 @@ away.
 C:\Apps\ITAM) and double-click CJW_Apps_ITAM.exe. If Windows shows "Windows protected your PC",
 choose More info, then Run anyway.</p>
 
-**Guides:** [Download version guides](guides/)
+**Guides:** [How to download, try and buy, step by step](guides/00-Download-Demo-and-Licence-Keys.html) · [All Download version guides](guides/)
 
 ## Editions and prices
 
