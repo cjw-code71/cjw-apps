@@ -43,8 +43,8 @@ title: "CJW Apps - Business Apps: CJW-Apps ITAM IT Asset Management"
     </div>
     <p>Installed by your IT team, on one PC or as a Windows service on a server, with a yearly licence key and an invoice. Editions for SMEs (Pro), a school (Education) and a multi-academy trust (Education Trust, several schools in one ITAM). Also for organisations where the Microsoft Store is blocked.</p>
     <div class="card-actions">
-      <span class="badge">Early access</span>
-      <a class="btn" href="mailto:{{ site.email }}?subject=ITAM%20Download%20version%3A%20demo%20key%20request">Request a demo key</a>
+      <a class="btn" href="../itam/download/">Download ITAM</a>
+      <a class="btn ghost" href="../itam/download/demo.html">Get a free demo key</a>
     </div>
     <div class="card-actions">
       <a class="btn ghost" href="../itam/download/">Editions and prices</a>

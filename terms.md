@@ -5,7 +5,7 @@ description: Terms for buying a CJW-Apps ITAM Download version licence key from 
 
 # CJW Apps — Terms and Conditions
 
-*Last updated 26 November 2026*
+*Last updated 29 November 2026*
 
 These terms cover buying a licence key for the **Download version of
 CJW-Apps ITAM** (Pro, Education or Education Trust). Please read them
@@ -50,7 +50,8 @@ Microsoft, and the book apps on Android by Google Play.
 ## Demo keys
 
 You can ask for a free 30-day demo key for any edition before you buy.
-It is the full edition for 30 days, with no payment details needed.
+It is the full edition for 30 days, with no payment details needed. There
+is one free demo for each person and organisation.
 Everything you enter carries on when you add a paid key.
 
 ## When a key ends

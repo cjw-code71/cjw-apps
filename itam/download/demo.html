@@ -1,0 +1,104 @@
+---
+title: "Free 30-day demo key: CJW-Apps ITAM Download version"
+description: Ask for a free 30-day demo key for CJW-Apps ITAM (Pro, Education or Education Trust) and try every feature on your own system.
+---
+
+<p class="crumbs"><a href="../../business/">Business</a> › <a href="../">CJW-Apps ITAM</a> › <a href="./">Download version</a> › Free demo</p>
+
+<h1>Free 30-day demo key</h1>
+
+<p>Try every feature of the edition you choose on your own system, for 30 days. The key is emailed to you straight
+away from {{ site.key_email }}. There is one free demo for each person and organisation, and no payment details are
+needed.</p>
+
+<p>When the demo ends, ITAM goes back to the free version (up to 100 assets). Nothing is deleted: buy a yearly
+licence and enter the new key to carry on with everything.</p>
+
+<p><a class="btn ghost" href="{{ site.key_service }}/download/itam">Download ITAM first (ZIP, about 21 MB)</a></p>
+
+<form id="demo-form" class="buy-form" novalidate>
+  <p>
+    <label for="demo-name"><strong>Your name</strong></label><br>
+    <input id="demo-name" type="text" maxlength="80" autocomplete="name" required class="form-box">
+  </p>
+  <p>
+    <label for="demo-org"><strong>Your organisation's name</strong></label><br>
+    <span class="hint">Shown in ITAM and on the key, for example "Oakfield Academy Trust".</span><br>
+    <input id="demo-org" type="text" maxlength="80" autocomplete="organization" required class="form-box">
+  </p>
+  <p>
+    <label for="demo-email"><strong>Your email address</strong></label><br>
+    <span class="hint">The demo key is sent here.</span><br>
+    <input id="demo-email" type="email" maxlength="200" autocomplete="email" required class="form-box">
+  </p>
+  <fieldset class="form-choice">
+    <legend><strong>Which edition do you want to try?</strong></legend>
+    <label><input type="radio" name="demo-edition" value="pro" checked> <strong>Pro</strong>: for businesses and charities</label><br>
+    <label><input type="radio" name="demo-edition" value="education"> <strong>Education</strong>: for one school</label><br>
+    <label><input type="radio" name="demo-edition" value="trust"> <strong>Education Trust</strong>: for a trust of schools</label>
+  </fieldset>
+  <p id="demo-schools-row" hidden>
+    <label for="demo-schools"><strong>Number of schools</strong> (2 to 10)</label><br>
+    <input id="demo-schools" type="number" min="2" max="10" value="2" class="form-box" style="width:6em">
+  </p>
+  <div class="cf-turnstile" data-sitekey="{{ site.turnstile_site_key }}" data-theme="auto"></div>
+  <p><button type="submit" id="demo-send" class="btn">Send me a demo key</button></p>
+  <p id="demo-answer" role="status" aria-live="polite" hidden></p>
+</form>
+
+<p class="hint">We use your details only to send the demo key and, if you ask, to help you with ITAM. See the
+<a href="../privacy.html">privacy policy</a>.</p>
+
+<style>
+  .form-box { width: 100%; max-width: 460px; min-height: 44px; padding: 8px 10px; font-size: 1rem; box-sizing: border-box; }
+  .hint { color: var(--muted); }
+  .form-choice { border: 0; padding: 0; margin: 0 0 1rem; line-height: 2.1; }
+  #demo-answer.good { color: #067647; font-weight: 600; }
+  #demo-answer.bad { color: #b42318; font-weight: 600; }
+  @media (prefers-color-scheme: dark) { #demo-answer.good { color: #75e0a7; } #demo-answer.bad { color: #fda29b; } }
+</style>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+<script>
+(function () {
+  var form = document.getElementById("demo-form");
+  var answer = document.getElementById("demo-answer");
+  var send = document.getElementById("demo-send");
+  var schoolsRow = document.getElementById("demo-schools-row");
+  function edition() { return form.querySelector('input[name="demo-edition"]:checked').value; }
+  form.querySelectorAll('input[name="demo-edition"]').forEach(function (r) {
+    r.addEventListener("change", function () { schoolsRow.hidden = edition() !== "trust"; });
+  });
+  function say(text, good) {
+    answer.textContent = text;
+    answer.className = good ? "good" : "bad";
+    answer.hidden = false;
+  }
+  form.addEventListener("submit", function (event) {
+    event.preventDefault();
+    var name = document.getElementById("demo-name").value.trim();
+    var org = document.getElementById("demo-org").value.trim();
+    var email = document.getElementById("demo-email").value.trim();
+    if (!name || !org) { say("Enter your name and your organisation's name.", false); return; }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { say("Enter a valid email address: the demo key is sent there.", false); return; }
+    var tokenBox = form.querySelector('[name="cf-turnstile-response"]');
+    var token = tokenBox ? tokenBox.value : "";
+    if (!token) { say("Tick the \"are you human\" check first.", false); return; }
+    send.disabled = true;
+    say("Sending...", true);
+    fetch("{{ site.key_service }}/demo", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ name: name, organisation: org, email: email, edition: edition(),
+                             schools: document.getElementById("demo-schools").value, turnstile: token })
+    }).then(function (r) { return r.json(); }).then(function (data) {
+      say(data.message || "Something went wrong. Please try again.", Boolean(data.ok));
+      if (data.ok) { form.querySelectorAll("input, button").forEach(function (el) { el.disabled = true; }); }
+      else { send.disabled = false; if (window.turnstile) window.turnstile.reset(); }
+    }).catch(function () {
+      say("The demo key could not be sent just now. Please try again later, or email {{ site.email }}.", false);
+      send.disabled = false;
+      if (window.turnstile) window.turnstile.reset();
+    });
+  });
+})();
+</script>

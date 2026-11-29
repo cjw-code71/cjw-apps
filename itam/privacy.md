@@ -6,7 +6,7 @@ title: CJW-Apps ITAM — Privacy Policy
 
 # CJW-Apps ITAM — Privacy Policy
 
-*CJW Apps · Last updated 26 November 2026*
+*CJW Apps · Last updated 29 November 2026*
 
 CJW-Apps ITAM is an IT asset management program for Windows. It runs on
 your own PC and keeps its data there. This policy explains what the
@@ -78,12 +78,23 @@ card or bank details.
 From Paddle we receive the buyer's name, email address, organisation and
 country, what was bought and the order number. We use them only to send
 and renew your licence key, to answer your questions, and for our
-accounts. They are kept on our own PC, with a list of the keys issued,
-for as long as the law requires us to keep business records (six years
-in the UK), and are never sold or shared.
+accounts. They are kept for as long as the law requires us to keep
+business records (six years in the UK), and are never sold or shared.
 
-When you ask for a demo key, we keep your email and the key we sent in
-the same way.
+When you ask for a free demo key, you give us your name, your
+organisation's name and your email address. We use them only to send the
+demo key, to make sure each person and organisation has one free demo,
+and to answer your questions. A Cloudflare Turnstile check on the form
+stops automated requests. We keep these details for up to two years, and
+never sell or share them.
+
+Licence and demo keys are made and sent automatically by our key service,
+which runs on [Cloudflare](https://www.cloudflare.com/privacypolicy/) and
+keeps a record of each key sent (organisation, email address, edition and
+dates). The emails are sent through
+[Resend](https://resend.com/legal/privacy-policy). Both act only on our
+behalf. To have your details removed, email
+[{{ site.email }}](mailto:{{ site.email }}).
 
 ## Removing your information
 
