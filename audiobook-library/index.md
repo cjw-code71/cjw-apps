@@ -18,6 +18,8 @@ thousands of files. For Android and Windows.
 - **Windows:** [Microsoft Store](https://apps.microsoft.com/detail/9NTCNMVBPCNG) (listed as "Audiobook Library Player")
 - **Android:** {% include google-play.html app="audiobook-library" name="Audiobook Library" style="line" %}
 
+<p>{% include ms-store.html id="9NTCNMVBPCNG" name="Audiobook Library" %}</p>
+
 ## Screenshots
 
 Press a picture to see it full size.

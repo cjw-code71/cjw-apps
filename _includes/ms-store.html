@@ -1,0 +1,7 @@
+{%- comment -%}
+Microsoft's official "Get it from Microsoft" badge for one app: include.id = its Store product ID; include.name = the
+app's name (for the alt text). The badge is the HTML-only version from Microsoft's badge generator
+(apps.microsoft.com/badge), so it needs no script: the dark badge on light pages, the light badge when the reader's
+system is in dark mode. mode=direct opens Microsoft's web installer on Windows.
+{%- endcomment -%}
+<a class="store-badge" href="https://apps.microsoft.com/detail/{{ include.id }}?mode=direct" title="{{ include.name }} in the Microsoft Store"><picture><source srcset="https://get.microsoft.com/images/en-us%20light.svg" media="(prefers-color-scheme: dark)"><img src="https://get.microsoft.com/images/en-us%20dark.svg" alt="Get {{ include.name }} from Microsoft" width="160" height="58"></picture></a>

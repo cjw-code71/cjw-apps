@@ -30,7 +30,7 @@ start straight away. Updates come automatically through the Store.
 - If Pro ends, nothing is deleted or locked. Only adding new assets
   pauses.
 
-<p><a class="btn" href="https://apps.microsoft.com/detail/9N828LN3WS8V">Get it from the Microsoft Store</a></p>
+<p>{% include ms-store.html id="9N828LN3WS8V" name="CJW-Apps ITAM" %}</p>
 
 <div class="callouts">
   <div class="callout"><strong>Every import is reviewed first</strong><p>Network scans, CSV files, Intune and Google Workspace: you see what would be added or changed before anything is saved.</p></div>

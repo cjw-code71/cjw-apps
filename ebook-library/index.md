@@ -22,6 +22,8 @@ natural voices that read your books aloud offline. eBook Library is the lighter 
 - **Windows:** [Microsoft Store](https://apps.microsoft.com/detail/9P23H7S4TF02) (listed as "eBook Library Bookshelf")
 - **Android:** {% include google-play.html app="ebook-library" name="eBook Library" style="line" %}
 
+<p>{% include ms-store.html id="9P23H7S4TF02" name="eBook Library" %}</p>
+
 ## Screenshots
 
 Press a picture to see it full size.

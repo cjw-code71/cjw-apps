@@ -23,7 +23,7 @@ title: CJW Apps - Audiobook and eBook Apps for Android and Windows
     <a href="../audiobook-library/"><img class="card-shot" src="../assets/screenshots/audiobook-library/player.png" alt="Audiobook Library's player" loading="lazy" width="700" height="450"></a>
     <p>All your audiobooks in one place, streamed straight from OneDrive, Google Drive or your device, with a player made for audiobooks.</p>
     <div class="card-actions">
-      <a class="btn" href="https://apps.microsoft.com/detail/9NTCNMVBPCNG">Microsoft Store</a>
+      {% include ms-store.html id="9NTCNMVBPCNG" name="Audiobook Library" %}
       {% include google-play.html app="audiobook-library" name="Audiobook Library" style="card" %}
     </div>
     <div class="card-actions">
@@ -42,7 +42,7 @@ title: CJW Apps - Audiobook and eBook Apps for Android and Windows
     <a href="../ebook-ai-reader/"><img class="card-shot" src="../assets/screenshots/ebook-ai-reader/reader.png" alt="eBook AI Reader reading a book aloud" loading="lazy" width="700" height="450"></a>
     <p>Read your ebooks, or have them read aloud: ePub, Kindle, PDF and more, with natural voices, including six of our own, that run offline. From OneDrive, Google Drive or your device.</p>
     <div class="card-actions">
-      <a class="btn" href="https://apps.microsoft.com/detail/9NWL094R78JQ">Microsoft Store</a>
+      {% include ms-store.html id="9NWL094R78JQ" name="eBook AI Reader" %}
       {% include google-play.html app="ebook-ai-reader" name="eBook AI Reader" style="card" %}
     </div>
     <div class="card-actions">
@@ -62,7 +62,7 @@ title: CJW Apps - Audiobook and eBook Apps for Android and Windows
     <a href="../ebook-library/"><img class="card-shot" src="../assets/screenshots/ebook-library/library.png" alt="eBook Library's library of covers" loading="lazy" width="700" height="450"></a>
     <p>All your ebooks in one tidy library, with covers, series and a comfortable reader. From OneDrive, Google Drive or your device. The lighter of the two eBook apps: no read-aloud.</p>
     <div class="card-actions">
-      <a class="btn" href="https://apps.microsoft.com/detail/9P23H7S4TF02">Microsoft Store</a>
+      {% include ms-store.html id="9P23H7S4TF02" name="eBook Library" %}
       {% include google-play.html app="ebook-library" name="eBook Library" style="card" %}
     </div>
     <div class="card-actions">

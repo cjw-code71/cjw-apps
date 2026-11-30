@@ -22,6 +22,8 @@ without the read-aloud voices.
 - **Windows:** [Microsoft Store](https://apps.microsoft.com/detail/9NWL094R78JQ) (listed as "eBook AI Reader")
 - **Android:** {% include google-play.html app="ebook-ai-reader" name="eBook AI Reader" style="line" %}
 
+<p>{% include ms-store.html id="9NWL094R78JQ" name="eBook AI Reader" %}</p>
+
 ## Screenshots
 
 Press a picture to see it full size.

@@ -173,3 +173,8 @@ tr:last-child td { border-bottom: 0; }
   /* the navy panels and icons sit on a near-navy page: a fine edge keeps their shape */
   .brand-panel, .division img, .crumb-icon, .heading-icon, .foot-brand img { box-shadow: 0 0 0 1px var(--line); }
 }
+
+/* Microsoft's official Store badge (_includes/ms-store.html), sized to sit beside the buttons */
+.store-badge { display: inline-flex; line-height: 0; border-radius: 8px; }
+.store-badge img { height: 44px; width: auto; }
+.store-badge:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
