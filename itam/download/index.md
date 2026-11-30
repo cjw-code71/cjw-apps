@@ -66,7 +66,7 @@ schools £549.
   deleted: all your data stays viewable and exportable.
 
 <p><a class="btn" href="demo.html">Get a free 30-day demo key</a>
-<a class="btn ghost" href="mailto:{{ site.email }}?subject=ITAM%20schools%20pilot">Join the schools pilot</a></p>
+{% if site.paddle.env == "production" %}<a class="btn ghost" href="buy.html">Buy a licence</a>{% endif %}</p>
 
 ## Guides
 
