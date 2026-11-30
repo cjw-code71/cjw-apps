@@ -48,7 +48,7 @@ Press a picture to see it full size.
 | **Paying** | Monthly or yearly, through your Microsoft account | A yearly licence key, with an invoice |
 | **Free** | Up to 100 assets | Up to 100 assets |
 | **Try it first** | A 30-day free trial of ITAM Pro | A free 30-day demo key for any edition, sent straight away |
-| **Schools** | One organisation | One school, or a trust with several schools |
+| **Schools** | No: for organisations | One school, or a trust with several schools |
 | **Available** | [Now](https://apps.microsoft.com/detail/9N828LN3WS8V) | [Now](download/): download it free, or [get a demo key](download/demo.html) |
 
 </div>
@@ -90,9 +90,11 @@ Try everything first with a free 30-day demo key for any edition.
 ## Find it automatically
 
 - Agentless network discovery (ping, WMI, SSH, SNMP): nothing to
-  install on the devices.
+  install on the devices. **Scan my network** finds your PC's own
+  networks, and **Find networks** reads the others from your router.
 - Microsoft Intune and Google Workspace device imports (ITAM Pro), on demand or on
-  a schedule.
+  a schedule. Devices that are no longer there, or have been renamed, are
+  shown for you to decide.
 - Every import is reviewed first: you see what would be added or
   changed before anything is saved.
 
