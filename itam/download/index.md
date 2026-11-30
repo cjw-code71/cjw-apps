@@ -68,6 +68,8 @@ schools £549.
 <p><a class="btn" href="demo.html">Get a free 30-day demo key</a>
 {% if site.paddle.env == "production" %}<a class="btn ghost" href="buy.html">Buy a licence</a>{% endif %}</p>
 
+For data protection officers: [how ITAM handles personal data](../data-protection.html).
+
 ## Guides
 
 The Download version has its [own guides](guides/): installing it,
