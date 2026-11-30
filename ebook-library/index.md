@@ -36,7 +36,8 @@ Windows, with free classics from Project Gutenberg.
   <figure><a href="../assets/screenshots/ebook-library/home.png"><img src="../assets/screenshots/ebook-library/home.png" alt="Home: recently added books" loading="lazy" width="700" height="450"></a><figcaption>Home: recently added books</figcaption></figure>
   <figure><a href="../assets/screenshots/ebook-library/library.png"><img src="../assets/screenshots/ebook-library/library.png" alt="The library, with search and filters" loading="lazy" width="700" height="450"></a><figcaption>The library, with search and filters</figcaption></figure>
   <figure><a href="../assets/screenshots/ebook-library/reader.png"><img src="../assets/screenshots/ebook-library/reader.png" alt="Reading Pride and Prejudice" loading="lazy" width="700" height="450"></a><figcaption>Reading Pride and Prejudice</figcaption></figure>
-  <figure><a href="../assets/screenshots/ebook-library/library-light.png"><img src="../assets/screenshots/ebook-library/library-light.png" alt="The library in the light theme" loading="lazy" width="700" height="450"></a><figcaption>The library in the light theme</figcaption></figure></div>
+  <figure><a href="../assets/screenshots/ebook-library/library-light.png"><img src="../assets/screenshots/ebook-library/library-light.png" alt="The library in the light theme" loading="lazy" width="700" height="450"></a><figcaption>The library in the light theme</figcaption></figure>
+  <figure><a href="../assets/screenshots/ebook-library/sources.png"><img src="../assets/screenshots/ebook-library/sources.png" alt="Sources: your files and folders, OneDrive and Google Drive, Project Gutenberg, Wikisource, Standard Ebooks and your own catalogues" loading="lazy" width="700" height="450"></a><figcaption>Sources: your files and folders, OneDrive and Google Drive, Project Gutenberg, Wikisource, Standard Ebooks and your own catalogues</figcaption></figure></div>
 
 ## Every book you have
 
