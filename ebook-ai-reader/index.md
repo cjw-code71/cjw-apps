@@ -19,10 +19,12 @@ without the read-aloud voices.
 
 ## Get it
 
-- **Windows:** [Microsoft Store](https://apps.microsoft.com/detail/9NWL094R78JQ) (listed as "eBook AI Reader")
 - **Android:** {% include google-play.html app="ebook-ai-reader" name="eBook AI Reader" style="line" %}
+- **Windows:** in the Microsoft Store:
 
 <p>{% include ms-store.html id="9NWL094R78JQ" name="eBook AI Reader" %}</p>
+
+Try every Pro feature free for 7 days from inside the app: nothing to pay and nothing to cancel.
 
 ## Screenshots
 
@@ -35,9 +37,7 @@ Windows, with free classics from Project Gutenberg.
   <figure><a href="../assets/screenshots/ebook-ai-reader/reader.png"><img src="../assets/screenshots/ebook-ai-reader/reader.png" alt="Reading Pride and Prejudice, with the sentence being read highlighted" loading="lazy" width="700" height="450"></a><figcaption>Reading Pride and Prejudice, with the sentence being read highlighted</figcaption></figure>
   <figure><a href="../assets/screenshots/ebook-ai-reader/library.png"><img src="../assets/screenshots/ebook-ai-reader/library.png" alt="The library, with search and filters" loading="lazy" width="700" height="450"></a><figcaption>The library, with search and filters</figcaption></figure>
   <figure><a href="../assets/screenshots/ebook-ai-reader/reader-light.png"><img src="../assets/screenshots/ebook-ai-reader/reader-light.png" alt="The same book in the light theme" loading="lazy" width="700" height="450"></a><figcaption>The same book in the light theme</figcaption></figure>
-  <figure><a href="../assets/screenshots/ebook-ai-reader/my-voices.png"><img src="../assets/screenshots/ebook-ai-reader/my-voices.png" alt="Settings: the natural voice and My voices, with six included voices" loading="lazy" width="700" height="450"></a><figcaption>Settings: the natural voice and My voices, with six included voices</figcaption></figure>
-  <figure><a href="../assets/screenshots/ebook-ai-reader/sources.png"><img src="../assets/screenshots/ebook-ai-reader/sources.png" alt="Sources: your files and folders, Project Gutenberg, Wikisource, the Internet Archive and your own catalogues" loading="lazy" width="700" height="450"></a><figcaption>Sources: your files and folders, Project Gutenberg, Wikisource, the Internet Archive and your own catalogues</figcaption></figure>
-</div>
+  <figure><a href="../assets/screenshots/ebook-ai-reader/my-voices.png"><img src="../assets/screenshots/ebook-ai-reader/my-voices.png" alt="Settings: the natural voice and My voices, with six included voices" loading="lazy" width="700" height="450"></a><figcaption>Settings: the natural voice and My voices, with six included voices</figcaption></figure></div>
 
 ## Every book you have
 
@@ -46,8 +46,8 @@ Windows, with free classics from Project Gutenberg.
 - Add single books, whole folders (kept up to date), or books from
   OneDrive and Google Drive
 - Open a book from your file manager or browser with "Open with"
-- Free books: Project Gutenberg, Wikisource, the Internet Archive, and your
-  own OPDS catalogues such as Calibre
+- Free books: Project Gutenberg, Wikisource, Standard Ebooks, and your own
+  OPDS catalogues such as Calibre
 
 ## Read aloud
 
@@ -64,9 +64,11 @@ Windows, with free classics from Project Gutenberg.
 - Home: continue reading, series in progress, recently added
 - Search and filter by author, series, genre, reading status and source
 - Bookmarks with notes
+- Your own shelf: group books your way (more shelves with Pro)
+- Your reading: this week's reading time and books finished
 - Scroll or turn pages, with your choice of text size and spacing
 
-## Pro (one-off purchase)
+## Pro (one-off purchase, try it free for 7 days)
 
 - The natural voice and My voices
 - Edit a book's details and cover, find details online, and edit several
@@ -75,6 +77,12 @@ Windows, with free classics from Project Gutenberg.
   cloud
 - Carry on from other devices: open a book on your phone where you
   stopped on your PC, and in eBook Library where you stopped here
+- As many shelves as you like
+- Full reading statistics: every month and year, time per book, streaks
+  and a yearly goal
+- Export your bookmarks and notes as text or Markdown
+
+No subscription: try it free for 7 days, then buy it once in the app.
 
 ## Private by design
 

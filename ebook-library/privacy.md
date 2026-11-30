@@ -6,7 +6,7 @@ title: eBook Library — Privacy Policy
 
 # eBook Library — Privacy Policy
 
-*CJW Apps · Last updated 26 November 2026*
+*CJW Apps · Last updated 30 November 2026*
 
 eBook Library is an ebook reader and library for Android and Windows.
 This policy explains what the app does with your information. In short:
@@ -91,7 +91,7 @@ account or personal information from the app.
 | Service | When |
 |---|---|
 | Microsoft (OneDrive) and Google (Google Drive) | When you connect them and add or update books there |
-| Project Gutenberg and Gutendex, Wikisource, the Internet Archive | When you browse, search or download free books |
+| Project Gutenberg and Gutendex, Wikisource, Standard Ebooks (and the Internet Archive, only to download again books added from it before) | When you browse, search or download free books |
 | OPDS catalogues you add yourself | When you open them; your user name and password go only to that catalogue |
 | Apple Books search, Open Library | When you use Find details online |
 | Archive of Our Own | Opened in your web browser when you choose it |

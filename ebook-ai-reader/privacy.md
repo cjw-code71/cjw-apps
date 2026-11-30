@@ -6,7 +6,7 @@ title: eBook AI Reader — Privacy Policy
 
 # eBook AI Reader — Privacy Policy
 
-*CJW Apps · Last updated 26 November 2026*
+*CJW Apps · Last updated 30 November 2026*
 
 eBook AI Reader is an ebook reader for Android and Windows that can read
 books aloud. This policy explains what the app does with your
@@ -105,7 +105,7 @@ account or personal information from the app.
 | Service | When |
 |---|---|
 | Microsoft (OneDrive) and Google (Google Drive) | When you connect them and add or update books there |
-| Project Gutenberg and Gutendex, Wikisource, the Internet Archive | When you browse, search or download free books |
+| Project Gutenberg and Gutendex, Wikisource, Standard Ebooks (and the Internet Archive, only to download again books added from it before) | When you browse, search or download free books |
 | OPDS catalogues you add yourself | When you open them; your user name and password go only to that catalogue |
 | Apple Books search, Open Library | When you use Find details online |
 | Hugging Face (huggingface.co) | Once for each, when you download the natural voice or My voices (Pocket TTS) |

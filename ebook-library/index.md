@@ -19,10 +19,12 @@ natural voices that read your books aloud offline. eBook Library is the lighter 
 
 ## Get it
 
-- **Windows:** [Microsoft Store](https://apps.microsoft.com/detail/9P23H7S4TF02) (listed as "eBook Library Bookshelf")
 - **Android:** {% include google-play.html app="ebook-library" name="eBook Library" style="line" %}
+- **Windows:** in the Microsoft Store, listed as "eBook Library Bookshelf":
 
 <p>{% include ms-store.html id="9P23H7S4TF02" name="eBook Library" %}</p>
+
+Try every Pro feature free for 7 days from inside the app: nothing to pay and nothing to cancel.
 
 ## Screenshots
 
@@ -34,9 +36,7 @@ Windows, with free classics from Project Gutenberg.
   <figure><a href="../assets/screenshots/ebook-library/home.png"><img src="../assets/screenshots/ebook-library/home.png" alt="Home: recently added books" loading="lazy" width="700" height="450"></a><figcaption>Home: recently added books</figcaption></figure>
   <figure><a href="../assets/screenshots/ebook-library/library.png"><img src="../assets/screenshots/ebook-library/library.png" alt="The library, with search and filters" loading="lazy" width="700" height="450"></a><figcaption>The library, with search and filters</figcaption></figure>
   <figure><a href="../assets/screenshots/ebook-library/reader.png"><img src="../assets/screenshots/ebook-library/reader.png" alt="Reading Pride and Prejudice" loading="lazy" width="700" height="450"></a><figcaption>Reading Pride and Prejudice</figcaption></figure>
-  <figure><a href="../assets/screenshots/ebook-library/library-light.png"><img src="../assets/screenshots/ebook-library/library-light.png" alt="The library in the light theme" loading="lazy" width="700" height="450"></a><figcaption>The library in the light theme</figcaption></figure>
-  <figure><a href="../assets/screenshots/ebook-library/sources.png"><img src="../assets/screenshots/ebook-library/sources.png" alt="Sources: your files and folders, Project Gutenberg, Wikisource, the Internet Archive and your own catalogues" loading="lazy" width="700" height="450"></a><figcaption>Sources: your files and folders, Project Gutenberg, Wikisource, the Internet Archive and your own catalogues</figcaption></figure>
-</div>
+  <figure><a href="../assets/screenshots/ebook-library/library-light.png"><img src="../assets/screenshots/ebook-library/library-light.png" alt="The library in the light theme" loading="lazy" width="700" height="450"></a><figcaption>The library in the light theme</figcaption></figure></div>
 
 ## Every book you have
 
@@ -45,8 +45,8 @@ Windows, with free classics from Project Gutenberg.
 - Add single books, whole folders (kept up to date), or books from
   OneDrive and Google Drive
 - Open a book from your file manager or browser with "Open with"
-- Free books: Project Gutenberg, Wikisource, the Internet Archive, and your
-  own OPDS catalogues such as Calibre
+- Free books: Project Gutenberg, Wikisource, Standard Ebooks, and your own
+  OPDS catalogues such as Calibre
 
 ## A library that stays tidy
 
@@ -54,9 +54,11 @@ Windows, with free classics from Project Gutenberg.
 - Search and filter by author, series, genre, reading status and source
 - Series in order
 - Bookmarks with notes
+- Your own shelf: group books your way (more shelves with Pro)
+- Your reading: this week's reading time and books finished
 - Scroll or turn pages, with your choice of text size and spacing
 
-## Pro (one-off purchase)
+## Pro (one-off purchase, try it free for 7 days)
 
 - Edit a book's details and cover
 - Find details online for one book or many, and edit several books
@@ -65,6 +67,12 @@ Windows, with free classics from Project Gutenberg.
   cloud
 - Carry on from other devices: open a book on your phone where you
   stopped on your PC, and in eBook AI Reader where you stopped here
+- As many shelves as you like
+- Full reading statistics: every month and year, time per book, streaks
+  and a yearly goal
+- Export your bookmarks and notes as text or Markdown
+
+No subscription: try it free for 7 days, then buy it once in the app.
 
 ## Private by design
 

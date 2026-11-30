@@ -15,10 +15,12 @@ thousands of files. For Android and Windows.
 
 ## Get it
 
-- **Windows:** [Microsoft Store](https://apps.microsoft.com/detail/9NTCNMVBPCNG) (listed as "Audiobook Library Player")
 - **Android:** {% include google-play.html app="audiobook-library" name="Audiobook Library" style="line" %}
+- **Windows:** in the Microsoft Store, listed as "Audiobook Library Player":
 
 <p>{% include ms-store.html id="9NTCNMVBPCNG" name="Audiobook Library" %}</p>
+
+Try every Pro feature free for 7 days from inside the app: nothing to pay and nothing to cancel.
 
 ## Screenshots
 
@@ -46,6 +48,8 @@ Windows, with free LibriVox audiobooks.
   screen
 - Free audiobooks: browse and stream over 20,000 classics read by LibriVox
   volunteers, no account needed
+- Your own shelf: group books your way (more shelves with Pro)
+- Your listening: this week's listening time and books finished
 
 ## A player made for audiobooks
 
@@ -57,10 +61,12 @@ Windows, with free LibriVox audiobooks.
 - Background playback, lock-screen and headphone controls, Android Auto,
   and the Windows media keys
 
-## Pro (one-off purchase)
+## Pro (one-off purchase, try it free for 7 days)
 
 - Download any book for offline listening: LibriVox, OneDrive and Google
   Drive
+- Save a copy: a downloaded book's files, with their details and cover, in
+  a folder you choose
 - Match book: narrator, series, description, cover and chapters found
   online
 - Edit a book's details and cover by hand
@@ -68,6 +74,12 @@ Windows, with free LibriVox audiobooks.
   over the originals in your cloud storage
 - Carry on from other devices: open a book on your phone where you
   stopped on your PC, and the other way round
+- As many shelves as you like
+- Full listening statistics: every month and year, time per book, streaks
+  and a yearly goal
+- Export your bookmarks and notes as text or Markdown
+
+No subscription: try it free for 7 days, then buy it once in the app.
 
 ## Private by design
 
