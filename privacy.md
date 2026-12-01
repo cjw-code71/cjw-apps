@@ -4,7 +4,7 @@ title: CJW Apps — Privacy Policy
 
 # CJW Apps — Privacy Policy
 
-*Last updated 30 November 2026*
+*Last updated 1 December 2026*
 
 This policy covers the apps published by CJW Apps:
 [Audiobook Library](audiobook-library/), [eBook AI Reader](ebook-ai-reader/)
@@ -147,6 +147,15 @@ anyone.
 ## Changes
 
 If this policy changes, the new version will be posted here with a new date.
+
+## Who we are
+
+CJW Apps is the trading name of Colin Wink, a sole trader in the United
+Kingdom. We are registered with the Information Commissioner's Office
+(ICO) as a data controller, registration number **ZC316178**
+([check the ICO register](https://ico.org.uk/ESDWebPages/Search)). If you
+are unhappy with how we handle your information, please contact us first;
+you can also complain to the [ICO](https://ico.org.uk/make-a-complaint/).
 
 ## Contact
 

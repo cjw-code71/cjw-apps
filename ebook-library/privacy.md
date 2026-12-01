@@ -6,7 +6,7 @@ title: eBook Library — Privacy Policy
 
 # eBook Library — Privacy Policy
 
-*CJW Apps · Last updated 30 November 2026*
+*CJW Apps · Last updated 1 December 2026*
 
 eBook Library is an ebook reader and library for Android and Windows.
 This policy explains what the app does with your information. In short:
@@ -120,6 +120,15 @@ anyone.
 
 If this policy changes, the new version will be posted here with a new
 date.
+
+## Who we are
+
+CJW Apps is the trading name of Colin Wink, a sole trader in the United
+Kingdom. We are registered with the Information Commissioner's Office
+(ICO) as a data controller, registration number **ZC316178**
+([check the ICO register](https://ico.org.uk/ESDWebPages/Search)). If you
+are unhappy with how we handle your information, please contact us first;
+you can also complain to the [ICO](https://ico.org.uk/make-a-complaint/).
 
 ## Contact
 

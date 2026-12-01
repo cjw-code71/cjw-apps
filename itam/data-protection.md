@@ -7,7 +7,7 @@ description: How CJW-Apps ITAM handles personal data under UK GDPR, for data pro
 
 # CJW-Apps ITAM — Data protection
 
-*CJW Apps · Last updated 30 November 2026*
+*CJW Apps · Last updated 1 December 2026*
 
 For data protection officers in schools, multi-academy trusts and
 businesses. In short: **ITAM runs on your own server and your data never
@@ -72,6 +72,15 @@ requester's name, email address and organisation, the edition and the
 dates of each key, kept as described in the
 [privacy policy](privacy.html#buying-the-download-version). Payments are
 handled by Paddle.com, our Merchant of Record.
+
+## Who we are
+
+CJW Apps is the trading name of Colin Wink, a sole trader in the United
+Kingdom. We are registered with the Information Commissioner's Office
+(ICO) as a data controller, registration number **ZC316178**
+([check the ICO register](https://ico.org.uk/ESDWebPages/Search)). If you
+are unhappy with how we handle your information, please contact us first;
+you can also complain to the [ICO](https://ico.org.uk/make-a-complaint/).
 
 ## Questions
 

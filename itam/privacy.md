@@ -6,7 +6,7 @@ title: CJW-Apps ITAM — Privacy Policy
 
 # CJW-Apps ITAM — Privacy Policy
 
-*CJW Apps · Last updated 30 November 2026*
+*CJW Apps · Last updated 1 December 2026*
 
 CJW-Apps ITAM is an IT asset management program for Windows. It runs on
 your own PC and keeps its data there. This policy explains what the
@@ -119,6 +119,15 @@ ITAM is a business tool and is not directed at children.
 
 If this policy changes, the new version is published on this page with
 a new date.
+
+## Who we are
+
+CJW Apps is the trading name of Colin Wink, a sole trader in the United
+Kingdom. We are registered with the Information Commissioner's Office
+(ICO) as a data controller, registration number **ZC316178**
+([check the ICO register](https://ico.org.uk/ESDWebPages/Search)). If you
+are unhappy with how we handle your information, please contact us first;
+you can also complain to the [ICO](https://ico.org.uk/make-a-complaint/).
 
 ## Contact
 
