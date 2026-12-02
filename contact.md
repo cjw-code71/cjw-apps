@@ -6,7 +6,8 @@ title: Contact - CJW Apps
 
 **CJW Apps**
 
-Email: [{{ site.email }}](mailto:{{ site.email }})
+Email: [{{ site.email }}](mailto:{{ site.email }})<br>
+LinkedIn: [CJW Apps on LinkedIn]({{ site.linkedin }}) (news and updates)
 
 Email is the way to reach us for everything: help with an app, a problem
 to report, an idea, or a question before you buy.
