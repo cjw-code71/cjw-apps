@@ -496,6 +496,14 @@ Google accounts take a role too.</p>
 </tr>
 </tbody>
 </table>
+<p><strong>Two ticks on top of the role.</strong> Press <strong>Access</strong> next to a user in <strong>Settings → Users &amp; Auth</strong>:
+- <strong>Can see costs and Finance</strong> (ticked for new accounts): without it the person sees no money anywhere. The Finance
+  page is refused, and purchase cost, replacement cost, cost per seat, disposal money and other amounts are left
+  out of every screen, export and history entry. <strong>Invoice</strong>, <strong>Order</strong>, <strong>Quote</strong> and <strong>Contract</strong> files are
+  hidden too. Only someone who can see costs can give this tick.
+- <strong>Auditor (change log and exports)</strong>: read-only access to the change log and to CSV exports of assets and
+  licences, without being an Editor or Administrator. Useful for an external auditor: give them <strong>Viewer</strong> and tick
+  <strong>Auditor</strong> (and <strong>Can see costs</strong> if they check spending).</p>
 <ul>
 <li>Buttons and tabs a role cannot use are <strong>greyed out with a lock</strong>. Hover to see which role is needed.</li>
 <li>New local accounts, invites and people who sign in with Microsoft in organisation mode start as <strong>Viewer</strong>.</li>
@@ -920,11 +928,11 @@ ITAM Pro):
   devices wait in a <a href="#4-kept-scans">kept scan</a> for review, and the alert bell says how many; only with <strong>Import new
   devices automatically</strong> on are the clearly new devices (known type, make and model) added by themselves.</p>
 <p><strong>One network at a time.</strong> Networks are always scanned one after the other, so a scan never loads more than one
-network at once. When you press <strong>Scan all networks</strong> (or <strong>Scan this school</strong>), the networks still to come show
+network at once. When you press <strong>Scan all networks</strong>, the networks still to come show
 "Waiting: another network is being scanned first" under <strong>Last scan</strong>.</p>
 <p><strong>A network's own scan time.</strong> Under <strong>Last scan</strong>, each network shows its <strong>Scan time</strong>: "With the schedule", or
-its own time. Press <strong>Change</strong> to give a busy network its own time, for example every day at 17:00 after the school
-day; the main schedule then leaves it out. Choose <strong>With the main schedule</strong> to put it back.
+its own time. Press <strong>Change</strong> to give a busy network its own time, for example every day at 18:00 after work;
+the main schedule then leaves it out. Choose <strong>With the main schedule</strong> to put it back.
 - <strong>Intune / Google</strong>: adds new devices of a known type, make and model, and updates existing ones when their
   type, make and model stay the same. These updates keep the tag, department, location, environment and rack
   you set in ITAM.</p>
@@ -1139,7 +1147,7 @@ network and storage), endoflife.date (devices such as iPads) and models CJW Apps
 <ul>
 <li>The list is signed by CJW Apps. ITAM checks the signature and refuses a list that was changed on the way.</li>
 <li><strong>Nothing is saved until you look.</strong> A new list shows in the alert bell and as <strong>Review update</strong> above Hardware
-  Models (editors who see every school). The review shows what would change, with the models in your inventory
+  Models (editors and administrators). The review shows what would change, with the models in your inventory
   first: new models, changed dates, models no longer listed and models where your own entry is kept. Press
   <strong>Apply update</strong>, <strong>Later</strong> or <strong>Do not apply</strong>.</li>
 <li><strong>Your own entries always win.</strong> Dates you set and your reference-table entries are never changed by the list.</li>

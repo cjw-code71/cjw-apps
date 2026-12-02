@@ -88,6 +88,13 @@ last 20 are kept under the alert bell (<strong>Recent messages</strong>), so you
 <a href="#free-version-and-licence-keys">Free version and licence keys</a> · <a href="#getting-help">Getting help</a></p>
 <hr />
 <h2 id="starting-itam">Starting ITAM</h2>
+<p><strong>"Windows protected your PC" when starting CJW_Apps_ITAM.exe</strong>
+Windows shows this for programs it has not seen often yet. Press <strong>More info</strong>, then <strong>Run anyway</strong>. If there is no
+<strong>Run anyway</strong> button, your organisation's policy (Intune or Group Policy) or Windows 11 <strong>Smart App Control</strong> is
+blocking programs that are not well known: ask your IT team to allow <code>CJW_Apps_ITAM.exe</code>, or email
+<a href="mailto:cjw-apps@cwink.com">cjw-apps@cwink.com</a>. Before <strong>Extract All</strong>, you can also right-click the ZIP, choose
+<strong>Properties</strong>, tick <strong>Unblock</strong> and press <strong>OK</strong>. If your antivirus holds the program, add an exclusion for ITAM's
+folder (for example <code>C:\Apps\ITAM</code>).</p>
 <p><strong>"Port 5050 is already in use"</strong>
 ITAM uses the next free port instead and opens it automatically. To choose a port yourself:
 <strong>Settings → Server &amp; Access</strong>, then <strong>Restart</strong>.</p>
@@ -122,7 +129,7 @@ icon near the clock and choose <strong>Quit ITAM</strong>, or (built-in <code>ad
 <h2 id="signing-in">Signing in</h2>
 <p><strong>A button or tab is greyed out with a lock</strong>
 Your role does not include it. Hover over it to see which role is needed, and ask an administrator to change
-your role in <strong>Settings → Users &amp; Auth</strong> (see Roles in the Setup guide). New accounts start as Viewer
+your role in <strong>Settings → Users &amp; Auth</strong> (see <a href="02-Installation-and-Configuration.html#roles">Roles</a> in the Installation &amp; Configuration Guide). New accounts start as Viewer
 (read-only).</p>
 <p><strong>"This needs the Editor role or higher" / "This needs the Administrator role"</strong>
 The same: the action needs a higher role.</p>
@@ -231,7 +238,8 @@ ID. A new entry can take a few minutes; then choose the key file again. See
 <a href="02-Installation-and-Configuration.html#windows-mac-and-linux-computers">Windows, Mac and Linux computers</a>.</p>
 <p><strong>Creating the service-account key is blocked by an organisation policy</strong>
 Turn off the policy <strong>Disable service account key creation</strong> for your organisation (IAM &amp; Admin →
-Organisation policies; needs the Organization Policy Administrator role). See the Setup guide.</p>
+Organisation policies; needs the Organization Policy Administrator role). See
+<a href="02-Installation-and-Configuration.html#google-workspace">Google Workspace</a> in the Installation &amp; Configuration Guide.</p>
 <p><strong>"The scope(s) were not added because they are invalid"</strong> on the consent screen's Data Access page
 Expected: Google does not allow the computers scope for a normal sign-in. Use the service account instead;
 nothing needs adding on the consent screen.</p>

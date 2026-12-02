@@ -39,7 +39,8 @@ licence and enter the new key to carry on with everything.</p>
   </fieldset>
   <p id="demo-schools-row" hidden>
     <label for="demo-schools"><strong>Number of schools</strong> (2 to 10)</label><br>
-    <input id="demo-schools" type="number" min="2" max="10" value="2" class="form-box" style="width:6em">
+    <input id="demo-schools" type="number" min="2" max="10" value="2" class="form-box" style="width:6em"><br>
+    <span class="hint">More than 10 schools? Email <a href="mailto:{{ site.email }}?subject=ITAM%20demo%20key%20for%20more%20than%2010%20schools">{{ site.email }}</a> and we will send a demo key for all of them.</span>
   </p>
   <div class="cf-turnstile" data-sitekey="{{ site.turnstile_site_key }}" data-theme="auto"></div>
   <p><button type="submit" id="demo-send" class="btn">Send me a demo key</button></p>

@@ -179,23 +179,23 @@ change page). A bar shows how many are ticked: press <strong>Edit together...</s
 <h2 id="qr-labels">QR labels</h2>
 <p>Each asset can have a label with a <strong>QR code</strong>. Scanning it with a phone or tablet camera opens the asset in ITAM
 (sign in first if asked). The label also shows the asset tag (or the name, if there is no tag), the name and, if you
-like, the school, the room and your organisation's name.</p>
+like, your organisation's name.</p>
 <p><strong>To print labels</strong>, press <strong>Print QR Labels</strong> in the side menu. You can also tick assets in the list and press
 <strong>Print labels...</strong>, or open an asset and press <strong>Print label</strong>. Then choose:
-- <strong>Labels for</strong>: the ticked assets, every asset you can see, or one school. If the school has rooms, you can choose
-  one <strong>Room</strong>. Decommissioned assets are only printed when you tick them.
+- <strong>Labels for</strong>: this asset, the ticked assets, or every asset. Decommissioned assets are only printed when you
+  tick them.
 - <strong>Label sheet</strong>: the A4 sheet you have, for example 21 per sheet (63.5 × 38.1 mm, Avery L7160 or similar).
 - <strong>Start at label</strong>: to use the rest of a sheet you have already started. 1 is the top-left label, counting across.</p>
 <p><strong>Open labels to print</strong> opens the labels in a new window and the print window appears. Choose A4, scale 100%
 (actual size) and no margins. The first time, tick <strong>Draw the label edges</strong> and print on plain paper. Hold it against
 a label sheet to check the labels line up.</p>
 <p><strong>The address in the QR codes.</strong> The QR code holds the address that phones and other computers use for ITAM, for
-example <code>https://itam-server:5443</code>. At first this is this PC's name on the network port. An administrator who can
-see every school can change it with <strong>Change</strong> in the label window. Labels already printed keep the address they
+example <code>https://itam-server:5443</code>. At first this is this PC's name on the network port. An administrator can
+change it with <strong>Change</strong> in the label window. Labels already printed keep the address they
 were printed with, so choose it before you print many. Phones must be on a network that can reach ITAM (see Network
 access in the Installation &amp; Configuration Guide).</p>
 <h2 id="stocktake">Stocktake</h2>
-<p><em>ITAM Pro and above.</em> A stocktake checks that the assets of a school (or site), or of one room, are really there.
+<p><em>ITAM Pro.</em> A stocktake checks that your assets are really there.
 Staff walk round with a phone, scan each asset's QR label and press <strong>Found here</strong>.</p>
 <p><strong>Before you start</strong>
 - Turn on network access, so phones on your Wi-Fi can reach ITAM (see
@@ -206,24 +206,20 @@ Staff walk round with a phone, scan each asset's QR label and press <strong>Foun
     the search bar). The label opens in Edge, whichever browser is the phone's default.
   - <strong>The phone's camera app:</strong> it opens labels in the phone's <strong>default</strong> browser (Safari on most iPhones). Sign in
     to ITAM in that browser.</p>
-<p><strong>Start a stocktake</strong> (editor). Press <strong>Stocktake</strong> in the side menu. Choose the school (in a trust) and, if you like,
-one room, then press <strong>Start stocktake</strong>. The assets there now (not decommissioned) are the list to find.</p>
+<p><strong>Start a stocktake</strong> (editor). Press <strong>Stocktake</strong> in the side menu, then <strong>Start stocktake</strong>. The assets in ITAM now
+(not decommissioned) are the list to find.</p>
 <p><strong>Check with a phone.</strong> The stocktake shows a QR code: scan it with the phone and sign in. The phone now shows the
 stocktake page and remembers it. Then scan each asset's label. The asset opens on the stocktake page: press
 <strong>Found here</strong>. Several people can check the same stocktake at once.
-- For a whole school, choose <strong>I am in</strong> (the room you are in) as you go. An asset that ITAM has in another room is
-  marked <strong>Wrong room</strong>. Press <strong>Found here, and record it in ...</strong> to change its room in ITAM (<strong>Moved here</strong>).
 - No label? Type the asset tag or serial number and press <strong>Found</strong>.
-- A label or tag that ITAM does not know is listed as <strong>Unknown</strong>. An asset of another school, or a decommissioned
-  one, is <strong>Not expected</strong>.
+- A label or tag that ITAM does not know is listed as <strong>Unknown</strong>. A decommissioned asset is <strong>Not expected</strong>.
 - Pressed it by mistake? Open <strong>Marked</strong> on the phone and press <strong>Undo</strong>.
 - <strong>Stop checking on this phone</strong> at the bottom goes back to using labels to open assets in ITAM.</p>
 <p><strong>Follow and finish it.</strong> In <strong>Stocktake</strong> on the computer, open the stocktake to see what is found, still to find,
-in another room, not expected or unknown. Filter the list with <strong>Show</strong>, or press <strong>Download CSV</strong>. When you have
+not expected or unknown. Filter the list with <strong>Show</strong>, or press <strong>Download CSV</strong>. When you have
 finished, press <strong>Close stocktake</strong>: everything not found is marked <strong>Missing</strong>, and nothing more can be marked.
 <strong>Remove</strong> deletes an open stocktake started by mistake. A closed stocktake is kept as a record.</p>
-<p>Every asset found gets today's date as <strong>Last Verified</strong> in its details. A room change made in a stocktake is in the
-asset's History.</p>
+<p>Every asset found gets today's date as <strong>Last Verified</strong> in its details.</p>
 <h2 id="attachments">Attachments</h2>
 <p><em>ITAM Pro and above.</em> Keep files and photos with an asset or a software licence: invoices, orders, quotes, contracts,
 warranty and disposal certificates, photos of the asset or its damage.</p>
@@ -239,8 +235,7 @@ warranty and disposal certificates, photos of the asset or its damage.</p>
 takes it off (it stays in earlier backups). Adding and removing files is written in the asset's History and the
 change log.</p>
 <p><strong>Who sees them.</strong> Everyone who can see the asset or licence sees its files. <strong>Invoice</strong>, <strong>Order</strong>, <strong>Quote</strong> and
-<strong>Contract</strong> files hold prices, so they are only shown to people with the <strong>Can see costs</strong> tick. In a trust, a
-school can add files to its own licences; files on a licence shared with other schools are added by trust IT.</p>
+<strong>Contract</strong> files hold prices, so they are only shown to people with the <strong>Can see costs</strong> tick.</p>
 <p>Deleting an asset or a licence also removes its files. The files are kept beside the database and copied with each
 full backup (see Backups in the Installation &amp; Configuration Guide).</p>
 <h2 id="disposal">Disposal</h2>
@@ -250,7 +245,7 @@ data was destroyed.</p>
 <li><strong>Ask</strong> (editor). Open the asset. In <strong>Disposal</strong>, give the reason and press <strong>Ask to dispose of it</strong>. Untick
    <strong>Holds data</strong> for things with no storage (a monitor, a keyboard). The asset shows <strong>Pending disposal</strong>. It must
    not be given out or being transferred.</li>
-<li><strong>Approve</strong> (administrator of that school). The bell shows disposals to approve. Press <strong>Approve</strong>, or <strong>Reject</strong>
+<li><strong>Approve</strong> (administrator). The bell shows disposals to approve. Press <strong>Approve</strong>, or <strong>Reject</strong>
    with a reason (the asset gets its old status back). An editor can <strong>Cancel</strong> before it is recorded.</li>
 <li><strong>Record</strong> (editor), once it has gone: how (recycled, sold, donated, returned, destroyed), the company or buyer,
    the money received (only people with <strong>Can see costs</strong> see or enter it), the date, and how the data was
@@ -260,7 +255,7 @@ data was destroyed.</p>
 </ol>
 <p><strong>Disposals</strong> in the side menu lists those waiting for approval, approved and not yet recorded, and disposed of,
 with how many still have no evidence. <strong>Download the disposal report (CSV)</strong> for your records or an auditor.</p>
-<p><strong>Bulk disposal</strong> (several assets of one school at once, for example a recycler's collection). Tick the assets in the
+<p><strong>Bulk disposal</strong> (several assets at once, for example a recycler's collection). Tick the assets in the
 asset list and press <strong>Dispose of...</strong>. Give the reason and say whether any of them hold data. They all become
 <strong>Pending disposal</strong> as one bulk disposal, shown at the top of <strong>Disposals</strong>:
 - an administrator presses <strong>Approve all</strong> (or <strong>Reject all</strong>);
@@ -323,12 +318,9 @@ the licence and use <strong>Named users</strong> near the bottom to list the peo
 <ul>
 <li>Type a name and an email address (optional) and press <strong>Add</strong>, or open <strong>Paste a list</strong> and paste one person a
   line as <code>Name, email</code> (copied from Excel works too). Someone already on the licence is skipped.</li>
-<li>Once anyone is listed, <strong>Compliance</strong> counts them against the seats: more people than seats is <strong>Out of
-  Compliance</strong>, half or fewer is <strong>Underutilized</strong>. <strong>Remove</strong> takes someone off when they leave.</li>
 <li>
-<p>In a trust, each school adds and sees its own people (trust IT chooses the school, or <em>Trust IT</em>); the count is for
-  the whole licence. When a school leaves the trust, its named users move with the licence or are taken off, with
-  the licence.</p>
+<p>Once anyone is listed, <strong>Compliance</strong> counts them against the seats: more people than seats is <strong>Out of
+  Compliance</strong>, half or fewer is <strong>Underutilized</strong>. <strong>Remove</strong> takes someone off when they leave.</p>
 </li>
 <li>
 <p><strong>Click a licence</strong> in the list to see all its details: seats and compliance, dates, cost per period and per
@@ -524,8 +516,7 @@ bulletin.</p>
 <p><strong>Data Check</strong> (side menu) shows how complete your asset details are: the share of key details filled in on active
 assets, and how many assets are missing each one (asset tag, serial number, make, model, location, department, user,
 purchase date, cost and warranty end). Click a detail to list only the assets missing it; click an asset to open it and
-fill the gap. Decommissioned assets are left out. Cost is only checked for people with <strong>Can see costs</strong>, and school
-users see their own school's assets.</p>
+fill the gap. Decommissioned assets are left out. Cost is only checked for people with <strong>Can see costs</strong>.</p>
 <h2 id="change-log">Change log</h2>
 <p>(admin) <strong>Change Log Ledger</strong> (menu) records every change: who did it, when, and what; an asset update lists the
 fields, for example <em>User: John Doe -&gt; Jane Smith</em>. You can search it, filter by action, person and date, and export

@@ -34,7 +34,7 @@ choose More info, then Run anyway.</p>
 | Edition | For | What it adds | Price a year (ex VAT) |
 |---|---|---|---|
 | **Free** | Anyone | Up to 100 assets, with no key and no sign-up | Free |
-| **Pro** | SMEs | No asset limit, Microsoft Intune and Google Workspace imports, stocktakes, photos and files, disposal records | £454.99 |
+| **Pro** | SMEs | No asset limit, Microsoft Intune and Google Workspace imports, stocktakes, photos and files, disposal records, monthly lifecycle date updates | £454.99 |
 | **Education** | One school | Pro, plus who has each device: staff, and pupils (name, year and class only, school-owned devices) and loans with due dates | £249 |
 | **Education Trust** | A multi-academy trust | Education for several schools in one ITAM: each school's own buildings and rooms, staff who see only their own school, transfers between schools, schools joining and leaving, and Finance by school | £349 for 2 schools, then £100 for each extra school |
 
