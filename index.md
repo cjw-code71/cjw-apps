@@ -19,6 +19,8 @@ title: CJW Apps - Audiobook, eBook and IT Asset Management Apps
       <p class="app-note">Read your ebooks, or have them read aloud by natural voices that work offline.</p>
       <div class="icon-row"><a href="ebook-library/"><img src="assets/icons/ebook-library.png" alt="" width="30" height="30">eBook Library</a></div>
       <p class="app-note">All your ebooks in one tidy library, with a comfortable reader.</p>
+      <div class="icon-row"><a href="tts-voice-studio/"><img src="assets/icons/tts-voice-studio.png" alt="" width="30" height="30">TTS Voice Studio</a></div>
+      <p class="app-note">Make your own voices for eBook AI Reader, on your PC (Windows, coming soon).</p>
     </div>
     <p class="platform">Android and Windows · Free to start, optional one-off Pro</p>
     <div class="card-actions"><a class="btn" href="entertainment/">See the Entertainment apps</a></div>

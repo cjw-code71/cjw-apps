@@ -4,15 +4,17 @@ title: CJW Apps — Privacy Policy
 
 # CJW Apps — Privacy Policy
 
-*Last updated 1 December 2026*
+*Last updated 3 December 2026*
 
 This policy covers the apps published by CJW Apps:
-[Audiobook Library](audiobook-library/), [eBook AI Reader](ebook-ai-reader/)
-and [eBook Library](ebook-library/), on Android and Windows. Each app also
+[Audiobook Library](audiobook-library/), [eBook AI Reader](ebook-ai-reader/),
+[eBook Library](ebook-library/) on Android and Windows, and TTS Voice Studio
+on Windows. Each app also
 has its own page with the details for that app:
 [Audiobook Library](audiobook-library/privacy.html),
 [eBook AI Reader](ebook-ai-reader/privacy.html),
-[eBook Library](ebook-library/privacy.html).
+[eBook Library](ebook-library/privacy.html),
+[TTS Voice Studio](tts-voice-studio/privacy.html).
 
 In short: **we don't collect anything.** There is no account with us, no
 analytics, no advertising and no server of ours that your data goes to.

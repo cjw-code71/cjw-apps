@@ -165,6 +165,7 @@ folder helps; it never contains passwords or keys.
 - [Audiobook Library](audiobook-library/privacy.html)
 - [eBook AI Reader](ebook-ai-reader/privacy.html)
 - [eBook Library](ebook-library/privacy.html)
+- [TTS Voice Studio](tts-voice-studio/privacy.html)
 - [CJW-Apps ITAM](itam/privacy.html)
 
 [All apps](./)
