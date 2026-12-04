@@ -30,7 +30,8 @@ Austen (1813, in the public domain). These are computer-generated voices.
 - Works best on a fast device (a phone with 8 GB of memory or more). If
   reading starts to pause between sentences, the app offers to switch back
   to a device voice.
-- You can also add your own voices, made with a voice-making app of ours.
+- You can also add your own voices, made with our Windows app
+  [TTS Voice Studio](../tts-voice-studio/).
   Only use a voice you own or have permission to use.
 
 The voices use Pocket TTS by Kyutai (voice model licensed

@@ -54,7 +54,8 @@ Windows, with free classics from Project Gutenberg.
 
 - Uses your device's voices, or natural voices (Pro) that run on your device,
   offline: the natural voice, and My voices, with six included English voices
-  (UK, US and Australian, female and male) or ones you make yourself
+  (UK, US and Australian, female and male) or ones you make yourself with
+  [TTS Voice Studio](../tts-voice-studio/) on Windows
 - [Hear the six included voices](voices.html)
 - Highlights the sentence being read
 - Sleep timer, lock-screen and headphone controls

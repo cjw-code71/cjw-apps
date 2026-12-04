@@ -15,7 +15,9 @@ is enough. For Windows.
 
 ## Get it
 
-- **Windows:** coming soon to the Microsoft Store.
+- **Windows:** in the Microsoft Store:
+
+<p>{% include ms-store.html id="9N4VVF0G3RDJ" name="TTS Voice Studio" %}</p>
 
 Try every Pro feature free for 7 days from inside the app: nothing to pay and nothing to cancel.
 
