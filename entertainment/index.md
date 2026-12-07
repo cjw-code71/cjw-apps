@@ -79,7 +79,7 @@ title: CJW Apps - Audiobook and eBook Apps for Android and Windows
       </div>
     </div>
     <a href="../tts-voice-studio/"><img class="card-shot" src="../assets/screenshots/tts-voice-studio/clone.png" alt="TTS Voice Studio building a voice" loading="lazy" width="700" height="412"></a>
-    <p>The companion app to eBook AI Reader: make your own text-to-speech voices from a short recording, on your PC and fully offline, then hear your books read in them.</p>
+    <p>The companion app to eBook AI Reader: make your own text-to-speech voices from a short recording, and turn ePubs, Word documents, PDFs or any text into audiobooks and voice-overs, on your PC and fully offline.</p>
     <div class="card-actions">
       {% include ms-store.html id="9N4VVF0G3RDJ" name="TTS Voice Studio" %}
     </div>
