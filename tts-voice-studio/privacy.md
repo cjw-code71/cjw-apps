@@ -6,10 +6,10 @@ title: TTS Voice Studio — Privacy Policy
 
 # TTS Voice Studio — Privacy Policy
 
-*CJW Apps · Last updated 3 December 2026*
+*CJW Apps · Last updated 7 December 2026*
 
-TTS Voice Studio is a Windows app for making text-to-speech voices, and
-the companion app to eBook AI Reader. This policy explains what the app
+TTS Voice Studio is a Windows app for making text-to-speech voices and
+turning text into audio, and the companion app to eBook AI Reader. This policy explains what the app
 does with your information. In short: **we don't collect anything.** The
 app works fully offline once its models are downloaded. There is no
 account with us, no analytics, no advertising and no server of ours that
@@ -22,12 +22,14 @@ Everything the app keeps is stored only on your PC:
 - your recordings and imported audio, and the text of each clip;
 - the voices you build, mix or import, and the sample voices that come
   with the app;
+- the texts and books you open in Narrate, unfinished narrations (so you
+  can carry on later) and My pronunciations;
 - the speech models, once you download them;
 - your settings;
 - a small diagnostic log. It stays on your PC.
 
-Uninstalling the app removes all of this. Voice files you export are
-saved where you choose (for example a folder, a USB stick or a cloud
+Uninstalling the app removes all of this. Voice files and audio you save
+(such as audiobooks, MP3 and WAV files) are saved where you choose (for example a folder, a USB stick or a cloud
 folder of your own); what happens to them after that is up to you.
 
 ## The microphone
@@ -37,12 +39,14 @@ press Record). **Capture from PC** (Pro) records sound playing on your
 computer only while you have it switched on. Recordings are processed on
 your PC and are never uploaded.
 
-## Making voices
+## Making voices and audio
 
-Cloning, speaking and transcribing all run on your PC. Your recordings,
-the text you type and the voices you make are not sent anywhere by this
-app. Voice cloning uses Pocket TTS by Kyutai (voice model licensed CC BY
-4.0); transcription uses OpenAI Whisper through sherpa-onnx.
+Cloning, speaking, narrating and transcribing all run on your PC. Your
+recordings, the text and books you open or type, and the voices and audio
+you make are not sent anywhere by this app. Voice cloning uses Pocket TTS by Kyutai (voice model licensed CC BY
+4.0); transcription uses OpenAI Whisper through sherpa-onnx. The optional
+narrators are Supertonic 3 by Supertone (model licensed OpenRAIL-M) and
+Chatterbox Turbo by Resemble AI (MIT).
 
 Before a voice or recording is added, the app asks you to confirm that it
 is your own voice or that you have the person's permission. Kyutai's
@@ -66,6 +70,7 @@ the app.
 | Service | When |
 |---|---|
 | Hugging Face (huggingface.co) | Once, when you download the voice model (Pocket TTS) |
+| Hugging Face (huggingface.co) | Once, if you download the Supertonic narrators (other languages) or Studio quality (Chatterbox Turbo) on the Models page |
 | GitHub (github.com) | Once, when you download the transcription model (Whisper), if you use Transcribe |
 | Microsoft Store | To buy Pro, or check whether it is unlocked |
 | apps.cwink.com, in your web browser | Only when you choose Privacy policy, Support or More apps |
