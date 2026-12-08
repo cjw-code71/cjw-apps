@@ -70,6 +70,9 @@ schools £549.
 
 For data protection officers: [how ITAM handles personal data](../data-protection.html).
 
+For schools and trusts: the [DfE standards fact sheet](../dfe-fact-sheet.pdf) (PDF, one page) to share with
+your business manager, DPO or trust board.
+
 ## Guides
 
 The Download version has its [own guides](guides/): installing it,

@@ -21,6 +21,9 @@ for SMEs, schools and school trusts.
 **Guides:** [Microsoft Store version](guides/) ·
 [Download version](download/guides/)
 
+**For schools and trusts:** [DfE standards fact sheet](dfe-fact-sheet.pdf) (PDF, one page):
+how ITAM helps you meet the DfE digital and technology standards, data protection and prices.
+
 <div class="shots">
   <figure><a href="guides/images/02-dashboard.png"><img src="guides/images/02-dashboard.png" alt="The dashboard: assets, warranties and licences at a glance" loading="lazy" width="720" height="450"></a><figcaption>The dashboard</figcaption></figure>
   <figure><a href="guides/images/18-import-review.png"><img src="guides/images/18-import-review.png" alt="Reviewing an import before anything is saved" loading="lazy" width="720" height="450"></a><figcaption>Every import is reviewed first</figcaption></figure>
@@ -76,7 +79,8 @@ Try everything first with a free 30-day demo key for any edition.
 <p><a class="btn" href="download/">Download ITAM</a>
 <a class="btn ghost" href="download/demo.html">Get a free demo key</a>
 <a class="btn ghost" href="download/">Editions and prices</a>
-<a class="btn ghost" href="download/guides/">Guides</a></p>
+<a class="btn ghost" href="download/guides/">Guides</a>
+<a class="btn ghost" href="dfe-fact-sheet.pdf">Schools fact sheet (PDF)</a></p>
 
 ## Know what you have
 
