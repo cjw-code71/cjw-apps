@@ -73,7 +73,7 @@ footer { max-width:1000px; margin:-40px auto 40px; padding:0 20px; font-size:.85
 </div></header>
 <main>
 <h1 id="user-guide">User Guide</h1>
-<p><em>CJW-Apps ITAM · Version 2.9.0 · For everyone who uses ITAM</em></p>
+<p><em>CJW-Apps ITAM · Version 2.9.5 · For everyone who uses ITAM</em></p>
 <p>Day-to-day use of ITAM. What you can do depends on your role (see the
 <a href="02-Installation-and-Configuration.html#roles">Installation &amp; Configuration Guide</a>): <strong>Viewers</strong> look, <strong>Editors</strong> also add, change, import and export,
 and <strong>Administrators</strong> do the rest. Actions are marked <strong>(editor)</strong> or <strong>(admin)</strong> below; a button your role
@@ -104,7 +104,7 @@ use the same dates; CSV files write them <code>2027-12-31</code>.</p>
 - <strong>Views &amp; Discovery</strong>: All Configuration Items, Servers &amp; Computers, Network Devices, Databases and Software
   Licences, each with a count. Click one to show it.
 - <strong>Data Management</strong>: Add Configuration Item, Add Database and Add Software Licence (admin).
-- <strong>Change Log Ledger</strong>, <strong>Settings</strong> and <strong>About CJW-Apps ITAM</strong> (version and a support link).
+- <strong>Change Log Ledger</strong>, <strong>Settings</strong> and <strong>About CJW-Apps ITAM</strong> (version, a support link and <strong>Leave a review</strong>).
 - The three-line button at the top left hides or shows the menu.</p>
 <p><strong>ITAM icon near the clock</strong> (on the PC that runs ITAM): shows that ITAM is running, even with its window closed.
 Click it, or right-click and choose <strong>Open ITAM</strong>, to open the window again. <strong>Quit ITAM</strong> stops the program (it asks
@@ -123,14 +123,15 @@ Click a tile to show that group.</p>
 <ul>
 <li><strong>Search</strong>: type in the search box to look across names, tags, serial numbers, makers, models,
   departments, users and tags. Press <code>/</code> to jump to the search box.</li>
-<li><strong>Filters</strong>: type (or a whole group), status, environment and location. <strong>Reset</strong> clears them.</li>
+<li><strong>Filters</strong>: type (or a whole group), status, environment, operating system support (<strong>Unsupported OS</strong> or <strong>OS
+  support ending soon</strong>) and location. <strong>Reset</strong> clears them.</li>
 <li><strong>Status pills</strong> under the filters show how many assets have each status; click one to filter by it.</li>
 <li><strong>Columns</strong>: choose which of the 21 asset details the table shows (purchase date, cost, supplier and warranty end
   start hidden). Your choice is remembered.</li>
 <li><strong>Sort</strong>: click a column heading.</li>
 <li><strong>Pages</strong>: choose 25, 50, 100 or 250 rows per page at the bottom.</li>
 </ul>
-<p>Click a row to see all of an asset's details, including its hardware lifecycle status.</p>
+<p>Click a row to see all of an asset's details, including its hardware lifecycle status and operating system support.</p>
 <h2 id="adding-and-changing-assets">Adding and changing assets</h2>
 <figure><img alt="" src="images/03-add-asset.png" loading="lazy" /><figcaption class="figure-caption">The asset form</figcaption></figure>
 <ul>
@@ -510,7 +511,27 @@ reference table or correct its dates in Excel: see the
 <p>(editor) <strong>Download EOL/EOS Report (CSV)</strong> saves the list as a report (Make, Model, CIs, Released, End of sale, End of
 support, Status, Source, End of security updates, Vendor bulletin, Last checked). It follows the search box and status
 filter, so you can export, for example, only the unsupported models.</p>
-<p>Lifecycle information from EOSL.ai (CC BY 4.0) and endoflife.date (MIT). Always confirm dates against the vendor's
+<h3 id="operating-system-support">Operating system support</h3>
+<p>ITAM reads each asset's <strong>OS</strong> field (for example <code>Windows 11 Pro 23H2</code> or <code>macOS 14 Sonoma</code>) and shows when Microsoft
+or Apple stops sending security updates for it. Windows Enterprise and Education editions get a longer support period
+than Home and Pro, and ITAM allows for that. The status is <strong>Supported</strong>, <strong>Support ending soon</strong> (under 12 months),
+<strong>Unsupported</strong> or <strong>Unknown</strong> (ITAM cannot tell the version from the OS field: add the version, such as <code>22H2</code>).</p>
+<ul>
+<li><strong>On an asset</strong>: open it to see its operating system support next to its hardware lifecycle.</li>
+<li><strong>On the dashboard</strong>: a banner says how many assets run an unsupported operating system, or one whose support ends
+  within 12 months. <strong>Show unsupported</strong> and <strong>Show ending soon</strong> open the asset list with just those assets.</li>
+<li><strong>In the asset list</strong>: the OS column shows a red <strong>Unsupported</strong> or amber <strong>Ending</strong> badge, and the <strong>Unsupported
+  OS</strong> and <strong>OS support ending soon</strong> filters list just those assets.</li>
+<li><strong>Under Hardware Models</strong>: the <strong>Operating systems</strong> table lists each Windows and macOS release in use, how many
+  assets run it, its end of support and its status, with unsupported releases first. The last column counts the assets
+  with Extended Security Updates.</li>
+<li><strong>Extended Security Updates</strong>: if you buy Microsoft's Extended Security Updates for a Windows 10 device, edit the
+  asset, tick <strong>Extended Security Updates bought</strong> and enter the date they run until. The asset counts as supported
+  until that date.</li>
+</ul>
+<p>Decommissioned assets are left out. The Windows and macOS dates are built into ITAM in every edition; in ITAM Pro
+the monthly lifecycle update list also brings the latest dates, so new releases appear without updating ITAM.</p>
+<p>Lifecycle information from EOSL.ai and endoflife.date (MIT). Always confirm dates against the vendor's
 bulletin.</p>
 <h2 id="data-check">Data Check</h2>
 <p><strong>Data Check</strong> (side menu) shows how complete your asset details are: the share of key details filled in on active
@@ -528,8 +549,9 @@ it to CSV (the export keeps your filters). Passwords and keys are never written 
   sign-outs</strong> in the action list to see only these.</li>
 <li><strong>Person</strong>: choose someone to see only what they did. In <strong>Settings → Users &amp; Auth</strong>, the <strong>Log</strong> button beside a
   user opens the change log for them.</li>
-<li>The action and person lists show what is in the log. The log is trimmed when it grows large; each asset's <strong>History</strong> is
-kept separately for the time chosen in <strong>Settings → Hardware &amp; Logs → Keep asset history</strong> (1, 2 or 5 years, or
+<li>The action and person lists show what is in the log. The log keeps entries for the time chosen in <strong>Settings → Hardware &amp; Logs → Keep
+the change log</strong> (2 years at first; older entries are saved to a CSV file first); each asset's <strong>History</strong> is kept
+separately for the time chosen in <strong>Settings → Hardware &amp; Logs → Keep asset history</strong> (1, 2 or 5 years, or
 forever; 2 years at first).</li>
 </ul>
 <h2 id="your-own-settings">Your own settings</h2>
@@ -545,6 +567,6 @@ forever; 2 years at first).</li>
 </ul>
 <div class="pager"><a href="02-Installation-and-Configuration.html">&larr; 2. Installation &amp; Configuration</a><a href="04-Troubleshooting.html">4. Troubleshooting &rarr;</a></div>
 </main>
-<footer>CJW-Apps ITAM 2.9.0 · Microsoft Store version · CJW Apps · cjw-apps@cwink.com · apps.cwink.com</footer>
+<footer>CJW-Apps ITAM 2.9.5 · Microsoft Store version · CJW Apps · cjw-apps@cwink.com · apps.cwink.com</footer>
 </body>
 </html>

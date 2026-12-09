@@ -1,23 +1,25 @@
 ---
-title: "CJW-Apps ITAM Download version: editions and prices"
-description: The Download version of CJW-Apps ITAM for SMEs, schools and school trusts. Free for up to 100 assets; Pro, Education and Education Trust editions with a yearly licence key.
+title: "CJW-Apps ITAM Download version: IT asset management for SMEs, schools and trusts"
+description: The Download version of CJW-Apps ITAM for SMEs, schools and school trusts. Free for up to 50 assets; Pro, Education and Education Trust editions with a yearly licence key.
 ---
 
 <p class="crumbs"><a href="../../business/"><img class="crumb-icon" src="../../assets/brand/cjw-business-icon.svg" alt="" width="18" height="18">Business</a> › <a href="../">CJW-Apps ITAM</a> › Download version</p>
 
 # <img class="title-icon app-icon" src="../../assets/icons/itam.png?v=2" alt="" width="60" height="60">ITAM: Download version
 
-For SMEs, schools and school trusts, and for organisations where the
-Microsoft Store is blocked. Your IT team installs it on one PC, or as a
+**IT asset management for SMEs, schools and school trusts, on your own Windows PC or server.**
+
+It also suits organisations where the Microsoft Store is blocked. Your
+IT team installs it on one PC, or as a
 Windows service on a server so colleagues use it from their browsers. You
 choose when to install updates.
 
-Download it free: without a key, ITAM is the free version (up to 100
+Download it free: without a key, ITAM is the free version (up to 50
 assets). To try everything first, get a **free 30-day demo key** for the
 edition you want (Pro, Education or Education Trust), sent to you straight
 away.
 
-<p><a class="btn" href="{{ site.key_service }}/download/itam">Download ITAM 2.9.0 (ZIP, about 21 MB)</a>
+<p><a class="btn" href="{{ site.key_service }}/download/itam">Download ITAM 2.9.5 (ZIP, about 21 MB)</a>
 <a class="btn ghost" href="demo.html">Get a free 30-day demo key</a>
 {% if site.paddle.env == "production" %}<a class="btn ghost" href="buy.html">Buy a licence key</a>{% endif %}</p>
 
@@ -27,13 +29,38 @@ choose More info, then Run anyway.</p>
 
 **Guides:** [How to download, try and buy, step by step](guides/00-Download-Demo-and-Licence-Keys.html) · [All Download version guides](guides/)
 
+<div class="shots">
+  <figure><a href="../guides/images/02-dashboard.png"><img src="../guides/images/02-dashboard.png" alt="The dashboard: assets, warranties and licences at a glance" loading="lazy" width="720" height="450"></a><figcaption>See what needs attention</figcaption></figure>
+  <figure><a href="../guides/images/10-discovery.png"><img src="../guides/images/10-discovery.png" alt="Network discovery finding devices on the network" loading="lazy" width="720" height="450"></a><figcaption>Find devices on your network</figcaption></figure>
+  <figure><a href="../guides/images/18-import-review.png"><img src="../guides/images/18-import-review.png" alt="Reviewing an import before anything is saved" loading="lazy" width="720" height="450"></a><figcaption>Check every change before it is saved</figcaption></figure>
+  <figure><a href="../guides/images/15-finance.png"><img src="../guides/images/15-finance.png" alt="The Finance page: spend by year and next year's forecast" loading="lazy" width="720" height="450"></a><figcaption>Plan your IT spending</figcaption></figure>
+</div>
+
+Press a picture to see it full size.
+
+## Why IT teams, schools and trusts choose it
+
+- **Your own server, your own updates:** run ITAM as a Windows service so colleagues use it from their browsers,
+  and install updates when it suits you.
+- **A yearly licence key with an invoice:** no Microsoft account or app store needed. Keys work offline.
+- **One register for everything:** PCs, laptops, Chromebooks, iPads, phones, printers, servers, network kit and
+  software licences, with warranties, costs and end-of-support dates.
+- **Built for schools:** who has each device (staff, and pupils by name, year and class only), loans with due
+  dates, and school departments from the start.
+- **Built for trusts:** several schools in one ITAM, staff who see only their own school, transfers between
+  schools, and Finance by school.
+- **Keep risky devices in view:** devices on Windows or macOS versions that no longer get security updates, and
+  hardware past its end of support, are flagged on the dashboard.
+- **Helps you meet the DfE standards** on asset registers and replacement planning: see the
+  [fact sheet](../dfe-fact-sheet.pdf).
+
 ## Editions and prices
 
 <div class="table-scroll" markdown="1">
 
 | Edition | For | What it adds | Price a year (ex VAT) |
 |---|---|---|---|
-| **Free** | Anyone | Up to 100 assets, with no key and no sign-up | Free |
+| **Free** | Anyone | Up to 50 assets, with no key and no sign-up | Free |
 | **Pro** | SMEs | No asset limit, Microsoft Intune and Google Workspace imports, stocktakes, photos and files, disposal records, monthly lifecycle date updates | £454.99 |
 | **Education** | One school | Pro, plus who has each device: staff, and pupils (name, year and class only, school-owned devices) and loans with due dates | £249 |
 | **Education Trust** | A multi-academy trust | Education for several schools in one ITAM: each school's own buildings and rooms, staff who see only their own school, transfers between schools, schools joining and leaving, and Finance by school | £349 for 2 schools, then £100 for each extra school |
@@ -49,9 +76,20 @@ schools £549.
   <div class="callout"><strong>Your data stays on your PC</strong><p>No account with us and no cloud of ours. Back it up to any folder you choose.</p></div>
 </div>
 
+## New in version 2.9.5
+
+- **Operating system support:** ITAM reads each device's Windows or macOS version and shows when its security
+  updates stop. The dashboard counts unsupported devices, and the asset list can show only them.
+- **Windows 10 Extended Security Updates:** tick it on a device and enter the date, and it counts as supported
+  until then.
+- **Chromebook update expiry dates** from Google Workspace, in Hardware Models (Pro and above).
+- **Change log kept by age** (1, 2 or 5 years, or always), with older entries saved to a CSV file in a folder you
+  choose, such as a network share your backups copy.
+- **Disable a user** when someone leaves, without losing their history.
+
 ## Licence keys
 
-- **Free:** no key needed. ITAM works as the free version (up to 100
+- **Free:** no key needed. ITAM works as the free version (up to 50
   assets) straight away.
 - **Demo:** a free [30-day key](demo.html) for the edition you want (Pro,
   Education or Education Trust), emailed to you straight away. One for
@@ -72,6 +110,37 @@ For data protection officers: [how ITAM handles personal data](../data-protectio
 
 For schools and trusts: the [DfE standards fact sheet](../dfe-fact-sheet.pdf) (PDF, one page) to share with
 your business manager, DPO or trust board.
+
+## Common questions
+
+<div class="faq">
+<details><summary>What is the difference from the Microsoft Store version?</summary>
+<p>The same program. The Download version adds the Education and Education Trust editions, a yearly licence key
+with an invoice, running as a Windows service, and choosing when to update. The Microsoft Store version is for
+organisations that prefer to install and pay through the Microsoft Store, monthly or yearly.</p>
+</details>
+<details><summary>Windows says "Windows protected your PC". Is it safe?</summary>
+<p>Windows shows this for new programs it has not seen often yet. Choose <strong>More info</strong>, then
+<strong>Run anyway</strong>. The ZIP comes only from this page.</p>
+</details>
+<details><summary>Does it need the internet?</summary>
+<p>No. ITAM and its licence keys work offline. It only goes online for things you switch on, such as Sign in with
+Microsoft or Google, Intune and Google Workspace imports, and the monthly lifecycle list (which can also be
+imported as a file on a PC without internet).</p>
+</details>
+<details><summary>Where is our data kept?</summary>
+<p>In a database on your own PC or server. There is no account with us and no cloud of ours. See
+<a href="../data-protection.html">how ITAM handles personal data</a>.</p>
+</details>
+<details><summary>Can we start free and buy later?</summary>
+<p>Yes. Enter the key in ITAM's About page: the features switch on at once, with no reinstall and no data to
+move. A demo key works the same way.</p>
+</details>
+<details><summary>What happens when a key ends?</summary>
+<p>ITAM goes back to the free version. Nothing is deleted or locked: all your data stays viewable, editable and
+exportable.</p>
+</details>
+</div>
 
 ## Guides
 

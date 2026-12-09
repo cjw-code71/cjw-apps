@@ -105,7 +105,7 @@ On the PC that runs ITAM. Nothing is sent to us. Make backups in
 <details markdown="1">
 <summary>What does the free version include?</summary>
 
-Up to 100 assets, with network discovery and CSV imports. Software
+Up to 50 assets, with network discovery and CSV imports. Software
 licences and decommissioned assets are not counted. ITAM Pro removes the
 limit and adds Microsoft Intune and Google Workspace device imports.
 

@@ -1,6 +1,6 @@
 ---
 title: CJW-Apps ITAM - IT Asset Management (ITAM) software for Windows
-description: CJW-Apps ITAM is IT asset management (ITAM) software for Windows that keeps your hardware and software licence register on your own PC. Microsoft Store version for small businesses, free for up to 100 assets; Download version for SMEs, schools and trusts.
+description: CJW-Apps ITAM is IT asset management (ITAM) software for Windows that keeps your hardware and software licence register on your own PC. Microsoft Store version for small businesses, free for up to 50 assets; Download version for SMEs, schools and trusts.
 ---
 
 <p class="crumbs"><a href="../business/"><img class="crumb-icon" src="../assets/brand/cjw-business-icon.svg" alt="" width="18" height="18">Business</a> › CJW-Apps ITAM</p>
@@ -49,7 +49,7 @@ Press a picture to see it full size.
 | **Install** | From the Microsoft Store, in a minute | By your IT team: on one PC, or as a Windows service on a server |
 | **Updates** | Automatic, through the Store | You choose when to install them |
 | **Paying** | Monthly or yearly, through your Microsoft account | A yearly licence key, with an invoice |
-| **Free** | Up to 100 assets | Up to 100 assets |
+| **Free** | Up to 50 assets | Up to 50 assets |
 | **Try it first** | A 30-day free trial of ITAM Pro | A free 30-day demo key for any edition, sent straight away |
 | **Schools** | No: for organisations | One school, or a trust with several schools |
 | **Available** | [Now](https://apps.microsoft.com/detail/9N828LN3WS8V) | [Now](download/): download it free, or [get a demo key](download/demo.html) |
@@ -59,7 +59,7 @@ Press a picture to see it full size.
 ## Microsoft Store version
 
 For starters and small businesses: install it from the Microsoft Store and
-start straight away. Free for up to 100 assets; ITAM Pro removes the limit
+start straight away. Free for up to 50 assets; ITAM Pro removes the limit
 and adds Microsoft Intune and Google Workspace device imports, from £44.99
 a month with a 30-day free trial.
 
@@ -72,7 +72,7 @@ a month with a 30-day free trial.
 
 For SMEs, schools and school trusts, and for organisations where the
 Microsoft Store is blocked. Your IT team installs it on one PC, or as a
-Windows service on a server. Free for up to 100 assets without a key;
+Windows service on a server. Free for up to 50 assets without a key;
 the Pro, Education and Education Trust editions are a yearly licence key.
 Try everything first with a free 30-day demo key for any edition.
 
@@ -89,6 +89,7 @@ Try everything first with a free 30-day demo key for any edition.
 - Purchase date, cost, supplier, PO / invoice number and warranty end,
   with a warning before a warranty runs out.
 - Hardware lifecycle: end-of-life and end-of-support dates.
+- Operating system support: devices on Windows or macOS versions that no longer get security updates are flagged on the dashboard and asset list.
 - Search, filters and CSV import and export.
 
 ## Find it automatically

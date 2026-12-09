@@ -5,7 +5,7 @@ description: Terms for buying a CJW-Apps ITAM Download version licence key from 
 
 # CJW Apps — Terms and Conditions
 
-*Last updated 29 November 2026*
+*Last updated 9 December 2026*
 
 These terms cover buying a licence key for the **Download version of
 CJW-Apps ITAM** (Pro, Education or Education Trust). Please read them
@@ -57,7 +57,7 @@ Everything you enter carries on when you add a paid key.
 ## When a key ends
 
 If a key ends (you cancel, or a renewal is not paid), ITAM goes back to
-the free version: up to 100 assets. **Nothing is deleted.** All your
+the free version: up to 50 assets. **Nothing is deleted.** All your
 data stays viewable and exportable, and the paid features come back
 when you enter a new key.
 
