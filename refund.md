@@ -5,7 +5,7 @@ description: The 30-day money-back guarantee for CJW-Apps ITAM Download version 
 
 # CJW Apps — Refund Policy
 
-*Last updated 26 November 2026*
+*Last updated 9 December 2026*
 
 ## 30-day money-back guarantee
 
@@ -28,7 +28,7 @@ working days.
 ## What happens to the licence
 
 When a purchase is refunded, its licence key is cancelled and ITAM goes
-back to the free version (up to 100 assets). **Nothing is deleted:** all
+back to the free version (up to 50 assets). **Nothing is deleted:** all
 your data stays viewable and exportable.
 
 ## After 30 days

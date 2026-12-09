@@ -1,6 +1,6 @@
 ---
 title: "CJW-Apps ITAM Download version: editions and prices"
-description: The Download version of CJW-Apps ITAM for SMEs, schools and school trusts. Free for up to 100 assets; Pro, Education and Education Trust editions with a yearly licence key.
+description: The Download version of CJW-Apps ITAM for SMEs, schools and school trusts. Free for up to 50 assets; Pro, Education and Education Trust editions with a yearly licence key.
 ---
 
 <p class="crumbs"><a href="../../business/"><img class="crumb-icon" src="../../assets/brand/cjw-business-icon.svg" alt="" width="18" height="18">Business</a> › <a href="../">CJW-Apps ITAM</a> › Download version</p>
@@ -12,7 +12,7 @@ Microsoft Store is blocked. Your IT team installs it on one PC, or as a
 Windows service on a server so colleagues use it from their browsers. You
 choose when to install updates.
 
-Download it free: without a key, ITAM is the free version (up to 100
+Download it free: without a key, ITAM is the free version (up to 50
 assets). To try everything first, get a **free 30-day demo key** for the
 edition you want (Pro, Education or Education Trust), sent to you straight
 away.
@@ -33,7 +33,7 @@ choose More info, then Run anyway.</p>
 
 | Edition | For | What it adds | Price a year (ex VAT) |
 |---|---|---|---|
-| **Free** | Anyone | Up to 100 assets, with no key and no sign-up | Free |
+| **Free** | Anyone | Up to 50 assets, with no key and no sign-up | Free |
 | **Pro** | SMEs | No asset limit, Microsoft Intune and Google Workspace imports, stocktakes, photos and files, disposal records, monthly lifecycle date updates | £454.99 |
 | **Education** | One school | Pro, plus who has each device: staff, and pupils (name, year and class only, school-owned devices) and loans with due dates | £249 |
 | **Education Trust** | A multi-academy trust | Education for several schools in one ITAM: each school's own buildings and rooms, staff who see only their own school, transfers between schools, schools joining and leaving, and Finance by school | £349 for 2 schools, then £100 for each extra school |
@@ -51,7 +51,7 @@ schools £549.
 
 ## Licence keys
 
-- **Free:** no key needed. ITAM works as the free version (up to 100
+- **Free:** no key needed. ITAM works as the free version (up to 50
   assets) straight away.
 - **Demo:** a free [30-day key](demo.html) for the edition you want (Pro,
   Education or Education Trust), emailed to you straight away. One for

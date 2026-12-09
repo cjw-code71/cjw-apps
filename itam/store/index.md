@@ -1,6 +1,6 @@
 ---
 title: "CJW-Apps ITAM Microsoft Store version: editions and prices"
-description: The Microsoft Store version of CJW-Apps ITAM, IT asset management for Windows. Free for up to 100 assets; ITAM Pro £44.99 a month or £454.99 a year, with a 30-day free trial.
+description: The Microsoft Store version of CJW-Apps ITAM, IT asset management for Windows. Free for up to 50 assets; ITAM Pro £44.99 a month or £454.99 a year, with a 30-day free trial.
 ---
 
 <p class="crumbs"><a href="../../business/"><img class="crumb-icon" src="../../assets/brand/cjw-business-icon.svg" alt="" width="18" height="18">Business</a> › <a href="../">CJW-Apps ITAM</a> › Microsoft Store version</p>
@@ -18,13 +18,13 @@ start straight away. Updates come automatically through the Store.
 
 | Edition | What you get | Price |
 |---|---|---|
-| **Free** | Up to 100 assets, with network discovery, CSV imports, licences, alerts, roles, the Finance page and backups | Free |
+| **Free** | Up to 50 assets, with network discovery, CSV imports, licences, alerts, roles, the Finance page and backups | Free |
 | **ITAM Pro** | No asset limit, plus Microsoft Intune and Google Workspace device imports, on demand or on a schedule, stocktakes with a phone, photos and files, disposal records, and monthly lifecycle date updates | £44.99 a month, or £454.99 a year (save about £85 a year), with a 30-day free trial |
 
 </div>
 
 - Software licences and decommissioned assets do not count towards the
-  100 assets.
+  50 assets.
 - You pay for ITAM Pro through your Microsoft account. Cancel any time
   there.
 - If Pro ends, nothing is deleted or locked. Only adding new assets
