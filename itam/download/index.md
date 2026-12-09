@@ -17,7 +17,7 @@ assets). To try everything first, get a **free 30-day demo key** for the
 edition you want (Pro, Education or Education Trust), sent to you straight
 away.
 
-<p><a class="btn" href="{{ site.key_service }}/download/itam">Download ITAM 2.9.0 (ZIP, about 21 MB)</a>
+<p><a class="btn" href="{{ site.key_service }}/download/itam">Download ITAM 2.9.5 (ZIP, about 21 MB)</a>
 <a class="btn ghost" href="demo.html">Get a free 30-day demo key</a>
 {% if site.paddle.env == "production" %}<a class="btn ghost" href="buy.html">Buy a licence key</a>{% endif %}</p>
 

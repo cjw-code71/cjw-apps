@@ -89,6 +89,7 @@ Try everything first with a free 30-day demo key for any edition.
 - Purchase date, cost, supplier, PO / invoice number and warranty end,
   with a warning before a warranty runs out.
 - Hardware lifecycle: end-of-life and end-of-support dates.
+- Operating system support: devices on Windows or macOS versions that no longer get security updates are flagged on the dashboard and asset list.
 - Search, filters and CSV import and export.
 
 ## Find it automatically

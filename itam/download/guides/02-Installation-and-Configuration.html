@@ -73,7 +73,7 @@ footer { max-width:1000px; margin:-40px auto 40px; padding:0 20px; font-size:.85
 </div></header>
 <main>
 <h1 id="installation--configuration-guide">Installation &amp; Configuration Guide</h1>
-<p><em>CJW-Apps ITAM · Version 2.9.0 · For administrators</em></p>
+<p><em>CJW-Apps ITAM · Version 2.9.5 · For administrators</em></p>
 <p>This guide covers installing ITAM, connecting it to your network and services, and every setting an administrator
 looks after. New to ITAM? Start with the <a href="01-Getting-Started.html">Getting Started guide</a>.</p>
 <p>Everything in this guide is done in <strong>Settings</strong> (the cog in the top bar), by an account with the
@@ -163,7 +163,7 @@ in, and others connect to it with their browser.</p>
   (<code>itam_before_upgrade_...db</code>) is kept in the <code>backups</code> folder, and also in your own backup folder when one is
   set; <strong>Backups</strong> lists it as <strong>Before upgrade</strong>, ready to restore. The last 5 are kept. If the database is damaged,
   ITAM does not upgrade it and says so when it starts: restore your newest backup.</li>
-<li><strong>Editions:</strong> free for up to 100 assets; a <a href="#licence-key-download-version">licence key</a> switches on Pro,
+<li><strong>Editions:</strong> free for up to 50 assets; a <a href="#licence-key-download-version">licence key</a> switches on Pro,
   Education or Education Trust.</li>
 <li><strong>Removing ITAM:</strong> quit it, then delete its folder. The data is in that folder, so make a backup to another
   folder first if you want to keep it (<a href="#backups">Backups</a>).</li>
@@ -203,7 +203,7 @@ folder on another drive or a NAS.</p>
 <code>C:\ProgramData\CJW-Apps-ITAM</code>, and ITAM keeps using it when an administrator starts it by hand.</p>
 <h3 id="licence-key-download-version">Licence key (Download version)</h3>
 <p>The Download version of ITAM uses a <strong>licence key</strong> from CJW Apps instead of a
-subscription. Without a key it is the free version (100 assets).</p>
+subscription. Without a key it is the free version (50 assets).</p>
 <ul>
 <li>Open <strong>About</strong>. Under <strong>Licence</strong>, paste the key (it starts with <code>ITAM1.</code>) and press <strong>Save key</strong>, or press
   <strong>Open key file</strong> and choose the <code>.itamkey</code> file CJW Apps sent. Any administrator who sees every school can do
@@ -211,7 +211,7 @@ subscription. Without a key it is the free version (100 assets).</p>
 <li><strong>About</strong> shows the edition, your organisation's name and the end date. A banner warns administrators in the last
   30 days. Enter the new key before the end date.</li>
 <li>The day after the end date ITAM is the free version again. Nothing is deleted or locked: viewing, editing,
-  exporting and backups all work; only adding beyond 100 assets and the paid features stop.</li>
+  exporting and backups all work; only adding beyond 50 assets and the paid features stop.</li>
 <li>An Education Trust key says how many schools can be <strong>in use</strong> (Onboarding, Active or Offboarding). Pending and
   Inactive schools do not count, so a school joining later can be set up as Pending. <strong>Settings → Schools &amp; Rooms</strong>
   shows how many are in use.</li>
@@ -235,7 +235,7 @@ subscription. Without a key it is the free version (100 assets).</p>
 <li><strong>Close the school (Inactive)</strong> works only when every list is empty. A school cannot be set to Inactive any other
   way while something is left. Everything about it, its history and the outcomes stay.</li>
 <li><strong>Schools joined and left (log)</strong> lists every change of a school's status, with who made it and a note, and can be
-  downloaded as a CSV. It is kept for good; the change log may be trimmed, this is not.</li>
+  downloaded as a CSV. It is kept for good, however long the change log is kept.</li>
 </ul>
 <hr />
 <h2 id="network-ports-and-protocols">Network ports and protocols</h2>
@@ -497,6 +497,10 @@ another program has the port), it shows a message saying why.</p>
   own account, ITAM asks for your current password first. Browsers do not fill these boxes in for you, so a saved
   password cannot slip in by mistake.</li>
 <li><strong>E-mail</strong> adds, changes or removes the address they can sign in with.</li>
+<li><strong>Disable</strong> stops someone signing in (for example while they are away or after they leave) without deleting them:
+  they are signed out at once, and their name stays in the change log and asset history. It works for local,
+  Microsoft and Google accounts. <strong>Enable</strong> lets them sign in again. You cannot disable your own account or the
+  main administrator.</li>
 <li>Five wrong passwords lock a username for 15 minutes; twenty wrong attempts from one address lock that
   address. Lockouts are written to the change log.</li>
 </ul>
@@ -1084,6 +1088,9 @@ under <strong>Add Google Account</strong>.</p>
   - ITAM remembers each device's Google ID on the asset. A later review or scheduled run matches the device on
     that ID first, so a renamed device (for example when its owner's name changes) updates the asset instead of
     adding a second one. Intune devices work the same way.
+  - Chromebooks: Google's automatic update expiry date is saved for each Chromebook model in <strong>Hardware Models</strong>
+    as its end of support and end of security updates (source: Google Workspace), so expired Chromebooks show as
+    Unsupported. Dates you set yourself are kept.
 - <strong>Review licence seats</strong> shows the seats <strong>assigned</strong> per Google licence and adds or updates them under
   Software Licences. See <a href="#google-licences-dates">Google licences: dates</a> below.
 - Set a <strong>Schedule</strong> to keep it up to date.</p>
@@ -1213,7 +1220,9 @@ its type's replacement age.</p>
 </ul>
 <h3 id="lifecycle-updates-pro">Lifecycle updates (Pro)</h3>
 <p>ITAM Pro downloads a checked list of model dates from CJW Apps once a month. It is built from EOSL.ai (servers,
-network and storage), endoflife.date (devices such as iPads) and models CJW Apps checked by hand.</p>
+network and storage), endoflife.date (devices such as iPads) and models CJW Apps checked by hand. From ITAM 2.9.5 it
+also carries the Windows and macOS end-of-support dates from endoflife.date, which replace the dates built into ITAM
+(see <a href="03-User-Guide.html#operating-system-support">Operating system support</a>).</p>
 <ul>
 <li>The list is signed by CJW Apps. ITAM checks the signature and refuses a list that was changed on the way.</li>
 <li><strong>Nothing is saved until you look.</strong> A new list shows in the alert bell and as <strong>Review update</strong> above Hardware
@@ -1228,7 +1237,7 @@ network and storage), endoflife.date (devices such as iPads) and models CJW Apps
   <strong>Import a list file</strong>. It is checked in the same way.</li>
 <li>(admin) <strong>Stop using the list</strong> goes back to the built-in table; your own entries stay.</li>
 </ul>
-<p>Lifecycle information from EOSL.ai (CC BY 4.0) and endoflife.date (MIT). Always confirm dates against the vendor's
+<p>Lifecycle information from EOSL.ai and endoflife.date (MIT). Always confirm dates against the vendor's
 bulletin.</p>
 <hr />
 <h2 id="asset-history-and-the-change-log">Asset history and the change log</h2>
@@ -1246,8 +1255,12 @@ bulletin.</p>
 <ul>
 <li><strong>Keep asset history</strong>: 1, 2 (the default) or 5 years, or forever. Older history is removed once a day. It is kept
   apart from the change log, so trimming the log never removes it.</li>
-<li><strong>Max Log Storage Boundary (MB)</strong>: how large the change log may grow before its oldest entries are trimmed.
-  <strong>Run Rotator Now</strong> trims it straight away.</li>
+<li><strong>Keep the change log</strong>: 1, 2 (the default) or 5 years, or always. Older entries are removed once a day, and never
+  just because the log is big. Before they go, they are saved to a CSV file.</li>
+<li><strong>Save old entries to</strong>: where those CSV files go, for example <code>D:\ITAM-Archive</code> or a network share
+  (<code>\\server\share\ITAM</code>) that your backups copy. Leave it empty to use the backup folder (a <code>change-log-archive</code>
+  folder inside it).</li>
+<li><strong>Tidy now</strong> removes the older entries straight away, saving them first.</li>
 </ul>
 <p>Passwords and keys are never written to the history or the log.</p>
 <hr />
@@ -1276,6 +1289,6 @@ blank means the purchase cost. The currency is the one chosen on the Software Li
   typing <code>RESET</code>. A full backup is made first.</p>
 <div class="pager"><a href="01-Getting-Started.html">&larr; 1. Getting Started</a><a href="03-User-Guide.html">3. User Guide &rarr;</a></div>
 </main>
-<footer>CJW-Apps ITAM 2.9.0 · Download version · CJW Apps · cjw-apps@cwink.com · apps.cwink.com</footer>
+<footer>CJW-Apps ITAM 2.9.5 · Download version · CJW Apps · cjw-apps@cwink.com · apps.cwink.com</footer>
 </body>
 </html>
