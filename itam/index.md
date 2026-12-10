@@ -90,7 +90,10 @@ Try everything first with a free 30-day demo key for any edition.
   with a warning before a warranty runs out.
 - Hardware lifecycle: end-of-life and end-of-support dates.
 - Operating system support: devices on Windows or macOS versions that no longer get security updates are flagged on the dashboard and asset list.
-- Search, filters and CSV import and export.
+- A replace-by date for every asset (an administrator can put a replacement off when there is no budget), plus
+  condition and owned / leased / loaned.
+- Search, filters, CSV import, and exports of any list to CSV or Excel with your own saved layouts; PDF reports
+  with ITAM Pro. Schools and trusts get a DfE asset register layout.
 
 ## Find it automatically
 
