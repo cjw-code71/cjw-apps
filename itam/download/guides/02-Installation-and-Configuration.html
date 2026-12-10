@@ -68,12 +68,12 @@ footer { max-width:1000px; margin:-40px auto 40px; padding:0 20px; font-size:.85
 </head>
 <body>
 <header class="bar"><div class="inner">
-  <a class="brand" href="../"><img src="images/itam-icon.png" alt="">ITAM</a>
+  <a class="brand" href="../" title="ITAM on apps.cwink.com"><img src="images/itam-icon.png" alt="">ITAM</a>
   <nav aria-label="Guides"><a href="index.html" class="">Contents</a><a href="00-Download-Demo-and-Licence-Keys.html" class="">Get ITAM</a><a href="01-Getting-Started.html" class="">1. Getting Started</a><a href="02-Installation-and-Configuration.html" class="here">2. Installation &amp; Configuration</a><a href="03-User-Guide.html" class="">3. User Guide</a><a href="04-Troubleshooting.html" class="">4. Troubleshooting</a></nav>
 </div></header>
 <main>
 <h1 id="installation--configuration-guide">Installation &amp; Configuration Guide</h1>
-<p><em>ITAM · Version 2.9.5 · For administrators</em></p>
+<p><em>ITAM · Version 2.9.6 · For administrators</em></p>
 <p>This guide covers installing ITAM, connecting it to your network and services, and every setting an administrator
 looks after. New to ITAM? Start with the <a href="01-Getting-Started.html">Getting Started guide</a>.</p>
 <p>Everything in this guide is done in <strong>Settings</strong> (the cog in the top bar), by an account with the
@@ -235,7 +235,7 @@ subscription. Without a key it is the free version (50 assets).</p>
 <li><strong>Close the school (Inactive)</strong> works only when every list is empty. A school cannot be set to Inactive any other
   way while something is left. Everything about it, its history and the outcomes stay.</li>
 <li><strong>Schools joined and left (log)</strong> lists every change of a school's status, with who made it and a note, and can be
-  downloaded as a CSV. It is kept for good, however long the change log is kept.</li>
+  downloaded as a CSV or an Excel file. It is kept for good, however long the change log is kept.</li>
 </ul>
 <hr />
 <h2 id="network-ports-and-protocols">Network ports and protocols</h2>
@@ -503,6 +503,20 @@ another program has the port), it shows a message saying why.</p>
   main administrator.</li>
 <li>Five wrong passwords lock a username for 15 minutes; twenty wrong attempts from one address lock that
   address. Lockouts are written to the change log.</li>
+</ul>
+<h3 id="reviewing-the-users-each-term-or-every-three-months">Reviewing the users each term (or every three months)</h3>
+<p>Check the list of people who can sign in to ITAM once a term (every three months for an organisation that is not a
+school): does everyone still need access, with the right role?
+The box above the user list shows when the list was last reviewed and names any enabled account that has not signed
+in for 90 days. Disable or delete the ones that are no longer needed, then press <strong>Mark as reviewed</strong>.</p>
+<ul>
+<li>When a new term starts (1 September, 1 January and 1 April) and the list has not been reviewed since, the alert
+  bell reminds administrators. A new install is not reminded until its first new term.</li>
+<li>Each review is written to the change log (<strong>USERS_REVIEWED</strong>), with how many accounts were enabled and which had
+  not been used, so you have a record for governors or an auditor.</li>
+<li>This helps with the DfE cyber security standard, which asks schools to review IT accounts each term. An
+  organisation that is not a school or trust is reminded every three months instead (1 January, 1 April, 1 July and
+  1 October), and the box says "this quarter" rather than a term.</li>
 </ul>
 <h3 id="roles">Roles</h3>
 <p>Each account has one role. Change it in the user list (<strong>Settings → Users &amp; Auth</strong>); invites for Microsoft and
@@ -1246,7 +1260,7 @@ bulletin.</p>
 <ul>
 <li><strong>Each asset's History</strong>: every change to the asset, field by field from the old value to the new one, with who made
   it and how (by hand, Edit together, CSV import, Intune, Google Workspace, network scan or a scheduled run). Open an
-  asset and press <strong>View full history</strong>; <strong>Download CSV</strong> saves it.</li>
+  asset and press <strong>View full history</strong>; <strong>Download CSV</strong> or <strong>Download Excel</strong> saves it.</li>
 <li><strong>The Change Log Ledger</strong> (left menu, administrators): every action in ITAM, including sign-ins (with the computer
   they came from), failed sign-ins, sign-outs, settings and imports. Filter it by person, or choose <strong>Sign-ins and
   sign-outs</strong>.</li>
@@ -1289,6 +1303,6 @@ blank means the purchase cost. The currency is the one chosen on the Software Li
   typing <code>RESET</code>. A full backup is made first.</p>
 <div class="pager"><a href="01-Getting-Started.html">&larr; 1. Getting Started</a><a href="03-User-Guide.html">3. User Guide &rarr;</a></div>
 </main>
-<footer>ITAM 2.9.5 · Download version · CJW Apps · cjw-apps@cwink.com · apps.cwink.com</footer>
+<footer>ITAM 2.9.6 · Download version · CJW Apps · cjw-apps@cwink.com · apps.cwink.com</footer>
 </body>
 </html>

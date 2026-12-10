@@ -54,8 +54,8 @@ Press a picture to see it full size.
 
 | Edition | What you get | Price |
 |---|---|---|
-| **Free** | Up to 50 assets, with network discovery, CSV imports, software licences, alerts, QR labels, roles, the Finance page, operating system support and backups | Free |
-| **ITAM Pro** | No asset limit, plus Microsoft Intune and Google Workspace device imports, on demand or on a schedule, stocktakes with a phone, photos and files, disposal records, and monthly lifecycle date updates | £44.99 a month, or £454.99 a year (save about £85 a year), with a 30-day free trial |
+| **Free** | Up to 50 assets, with network discovery, CSV imports, CSV and Excel exports, software licences, alerts, QR labels, roles, the Finance page, operating system support and backups | Free |
+| **ITAM Pro** | No asset limit, plus Microsoft Intune and Google Workspace device imports, on demand or on a schedule, stocktakes with a phone, photos and files, disposal records, PDF reports, and monthly lifecycle date updates | £44.99 a month, or £454.99 a year (save about £85 a year), with a 30-day free trial |
 
 </div>
 
@@ -69,7 +69,19 @@ Press a picture to see it full size.
   <div class="callout"><strong>Your data stays on your PC</strong><p>No ITAM account and no cloud of ours. Back it up to any folder you choose.</p></div>
 </div>
 
-## New in version 2.9.5
+## New in version 2.9.6
+
+- **Exports your way:** choose the fields, their order and headings for any list, save the layout, and download it
+  as CSV or Excel (real dates and pounds, totals and filters). ITAM Pro adds PDF reports.
+- **Ready-made layouts:** asset register, warranties ending, out of support, replacements due, licence renewals and
+  disposals, plus import layouts for six helpdesks (Autotask, Halo, Freshservice, ServiceDesk Plus, Jira and
+  ConnectWise).
+- **Replace-by dates:** every asset shows when it is due for replacement. No budget this year? An administrator can
+  put it off, with a reason.
+- **Condition and owned / leased / loaned** on each asset, and **Export to Excel** on the Finance page.
+- **A reminder every three months** to review who can sign in to ITAM.
+
+### Also new in 2.9.5
 
 - **Operating system support:** ITAM reads each device's Windows or macOS version and shows when its security
   updates stop. The dashboard counts unsupported devices, and the asset list can show only them.
@@ -104,7 +116,7 @@ Administrator, and the change log shows who changed what.</p>
 everything. Only adding more than 50 assets, and the Pro features, stop.</p>
 </details>
 <details><summary>Can I get my data out?</summary>
-<p>Yes, at any time. Export assets and licences to CSV for Excel, and back up the whole database to any folder.</p>
+<p>Yes, at any time. Export any list to CSV or Excel, choosing the fields you want, and back up the whole database to any folder.</p>
 </details>
 </div>
 

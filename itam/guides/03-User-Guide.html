@@ -73,7 +73,7 @@ footer { max-width:1000px; margin:-40px auto 40px; padding:0 20px; font-size:.85
 </div></header>
 <main>
 <h1 id="user-guide">User Guide</h1>
-<p><em>ITAM · Version 2.9.5 · For everyone who uses ITAM</em></p>
+<p><em>ITAM · Version 2.9.6 · For everyone who uses ITAM</em></p>
 <p>Day-to-day use of ITAM. What you can do depends on your role (see the
 <a href="02-Installation-and-Configuration.html#roles">Installation &amp; Configuration Guide</a>): <strong>Viewers</strong> look, <strong>Editors</strong> also add, change, import and export,
 and <strong>Administrators</strong> do the rest. Actions are marked <strong>(editor)</strong> or <strong>(admin)</strong> below; a button your role
@@ -124,14 +124,26 @@ Click a tile to show that group.</p>
 <li><strong>Search</strong>: type in the search box to look across names, tags, serial numbers, makers, models,
   departments, users and tags. Press <code>/</code> to jump to the search box.</li>
 <li><strong>Filters</strong>: type (or a whole group), status, environment, operating system support (<strong>Unsupported OS</strong> or <strong>OS
-  support ending soon</strong>) and location. <strong>Reset</strong> clears them.</li>
+  support ending soon</strong>), replacement (<strong>Replacement due within a year</strong> or <strong>Replacement overdue</strong>) and location.
+  <strong>Reset</strong> clears them.</li>
 <li><strong>Status pills</strong> under the filters show how many assets have each status; click one to filter by it.</li>
-<li><strong>Columns</strong>: choose which of the 21 asset details the table shows (purchase date, cost, supplier and warranty end
-  start hidden). Your choice is remembered.</li>
+<li><strong>Columns</strong>: choose which asset details the table shows (purchase date, cost, supplier, warranty end, <strong>Condition</strong>,
+  <strong>Owned / Leased</strong> and <strong>Replace By</strong> start hidden). Your choice is remembered.</li>
 <li><strong>Sort</strong>: click a column heading.</li>
 <li><strong>Pages</strong>: choose 25, 50, 100 or 250 rows per page at the bottom.</li>
 </ul>
-<p>Click a row to see all of an asset's details, including its hardware lifecycle status and operating system support.</p>
+<p>Click a row to see all of an asset's details, including its hardware lifecycle status, operating system support and
+replace-by date.</p>
+<h3 id="replace-by-date">Replace-by date</h3>
+<p>Every asset with a purchase date has a <strong>Replace by</strong> date: its purchase date plus its type's replacement age (set in
+<strong>Finance → Replacement ages</strong>, for example Laptop 4 years; other types use the write-off period), or sooner when its
+model's support ends. It is red when overdue and amber when due within a year. Decommissioned assets have none.</p>
+<p>(admin) <strong>Put off replacement</strong>: when a replacement has to wait, for example because there is no budget this year,
+open the asset, press <strong>Put off replacement</strong>, choose the new date and give a reason. You approve it as an
+administrator (a school's administrator for that school's assets): your name, the date and the reason are shown on
+the asset and kept in its <strong>History</strong> and the change log. The asset is then due on the new date, and <strong>Finance</strong>
+counts its replacement in that year. <strong>Change put-off</strong> sets another date; <strong>Cancel put-off</strong> makes it due on its
+planned date again.</p>
 <h2 id="adding-and-changing-assets">Adding and changing assets</h2>
 <figure><img alt="" src="images/03-add-asset.png" loading="lazy" /><figcaption class="figure-caption">The asset form</figcaption></figure>
 <ul>
@@ -141,7 +153,9 @@ Click a tile to show that group.</p>
   asset only.</li>
 <li><strong>Purchase &amp; Warranty</strong> (optional): purchase date, cost, replacement cost, supplier, PO / invoice number and warranty
   end. <strong>Replacement cost</strong> is what it should cost to replace the asset; Finance uses it for replacements (blank: the
-  purchase cost). The asset's
+  purchase cost). <strong>Condition</strong> (New, Refurbished, Used or Donated) and <strong>Owned / leased / loaned</strong> say how the
+  asset came to you, for the asset register; leave them as <em>Not recorded</em> if you don't know. A CSV file can use
+  everyday words for them (for example <em>refurb</em>, <em>second hand</em>, <em>lease</em>, <em>rented</em> or <em>on loan</em>). The asset's
   details show the warranty in green while it runs, amber in its last month, red in its last week and grey once ended.
   Scans and Intune / Google imports never change these.</li>
 <li><strong>Imported By</strong> (section 5, filled in by ITAM, not editable): where the asset came from (Microsoft Intune, Google
@@ -159,7 +173,7 @@ Click a tile to show that group.</p>
 <li><strong>History</strong> (at the end of an asset's details) shows the last change: when, who (a user name, or <em>Scheduled run
   (automatic)</em>), how (by hand, Edit together, CSV import, Microsoft Intune, Google Workspace or network scan) and each
   field that changed, from its old value to the new one. <strong>View full history</strong> opens every change, newest first, with
-  a search box and <strong>Download CSV</strong> (one row per changed field). Saving without changing anything adds nothing. The
+  a search box, <strong>Download CSV</strong> and <strong>Download Excel</strong> (one row per changed field). Saving without changing anything adds nothing. The
   history of a deleted asset is kept too.</li>
 </ul>
 <h3 id="editing-several-assets-together">Editing several assets together</h3>
@@ -377,7 +391,8 @@ what the hardware is still worth at the end of the year, and what is coming up. 
 <li><strong>Coming up</strong> (this year only): renewals month by month in the next 3, 6 or 12 months: licence payments due (seats ×
   price per seat) and warranties ending. Up to 30 days late is shown in red. Click a name to open it. Below it, the
   assets <strong>due for replacement</strong> now or within a year (by their type's replacement age, or sooner when their model's
-  support ends, at their replacement cost).</li>
+  support ends, or on the date an administrator put it off to, at their replacement cost; see
+  <a href="#replace-by-date">Replace-by date</a>).</li>
 <li><strong>Spend detail</strong>: the hardware bought and the software costs of the year, item by item.</li>
 <li><strong>Savings &amp; gaps</strong>: <strong>unused licence seats</strong> and what they cost a year, and <strong>missing details</strong> (assets with no cost,
   purchase date or warranty date).</li>
@@ -387,7 +402,12 @@ its replacement age in that year, at its replacement cost (or what it cost, if t
 carried on. The <strong>Due in</strong> tab (in place of Coming up) lists everything due in that year: each licence payment as it
 renews (a monthly licence as one line with its payments for the year), warranties ending, and the replacements.</p>
 <p><strong>Past years</strong> have no Coming up tab: renewals only matter from today on.</p>
-<p><strong>CSV</strong> saves a table for a spreadsheet; <strong>Print</strong> prints just the report (or saves it as a PDF).</p>
+<p><strong>CSV</strong> saves a table for a spreadsheet; <strong>Print</strong> prints just the report (or saves it as a PDF).
+<strong>Export to Excel</strong> saves the year on screen as one Excel workbook, a sheet for each table: <strong>About</strong> (the year,
+school and settings), <strong>Years</strong>, the year's <strong>hardware</strong> (or, in a forecast year, its <strong>replacements</strong>), its
+<strong>software</strong>, <strong>Renewals coming up</strong> and, in a trust, each <strong>school</strong>. Amounts are real numbers shown in pounds, dates
+are real dates, totals are formulas, and the headings stay at the top with a filter on each, so you can sort, filter
+and add to it in Excel.</p>
 <p>How the figures are worked out: hardware counts in the year of its purchase date. A subscription counts for the part
 of the year it ran, from its purchase date (or the day it was added) until it expired without renewal or was
 discontinued; current subscriptions are expected to carry on, so next year is a forecast. A one-off licence counts
@@ -415,7 +435,8 @@ it is hidden. Red items are listed first. Green messages are never counted.</p>
 <p>Everything is in <strong>Settings → Import &amp; Export</strong> (editor). Viewers cannot export.</p>
 <figure><img alt="" src="images/07-import-export.png" loading="lazy" /><figcaption class="figure-caption">Import and export</figcaption></figure>
 <p><strong>Assets</strong>
-- <strong>Export ITAM to CSV</strong>: the asset list, following the filters set on the dashboard.
+- <strong>Export assets…</strong>: the asset list, following the filters set on the dashboard. Pick a layout, or choose the
+  fields yourself (see <a href="#choosing-what-goes-in-an-export">Choosing what goes in an export</a>).
 - <strong>Download CSV Template</strong>: an empty file with the right columns.
 - <strong>Bulk CI CSV Import</strong> (editor):
   1. Choose your file.
@@ -437,7 +458,8 @@ it is hidden. Red items are listed first. Green messages are never counted.</p>
 <p><strong>Licences</strong>
 - <strong>Download CSV Template</strong> (Software Licences): the columns plus an example row. Rows whose name starts with <code>EXAMPLE</code> are always
   skipped.
-- <strong>Export Licences to CSV</strong>: every licence. Licence keys are never exported.
+- <strong>Export licences...</strong>: every licence, as CSV, Excel or PDF (see <em>Choosing what goes in an export</em>). Licence keys
+  are never exported.
 - <strong>Bulk Licences CSV Import</strong> (editor): opens the same kind of review as assets: what each row will add or update
   (matched by name, with each change shown old → new) and which rows have problems. Untick rows to leave them out,
   or <strong>Edit</strong> a row and <strong>Check and keep</strong> to fix it, then press <strong>Import</strong>.
@@ -455,6 +477,92 @@ it is hidden. Red items are listed first. Green messages are never counted.</p>
     are not in the CSV: paste them into the licence.</p>
 <p><strong>Hardware reference table</strong>: see <a href="#hardware-models-and-lifecycle">Hardware models and lifecycle</a>.</p>
 <p>Formulas are made harmless in every export, so a cell starting with <code>=</code> cannot run in Excel.</p>
+<h3 id="choosing-what-goes-in-an-export">Choosing what goes in an export</h3>
+<p><strong>Export assets…</strong> opens a window where you decide what the file holds.</p>
+<ul>
+<li><strong>Layout</strong>: start from a ready-made one, or one saved by someone in your organisation.</li>
+<li><strong>Asset register</strong>: what each asset is, where it is, who has it and when it is due for replacement.</li>
+<li><strong>Warranties ending</strong>: assets whose warranty has ended or ends within a year.</li>
+<li><strong>Out of support</strong>: assets whose model or operating system is out of support, or will be within a year, with
+    the dates and any Extended Security Updates.</li>
+<li><strong>Replacements due</strong>: assets due for replacement within a year, or overdue, with their age and the cost where
+    it is known.</li>
+<li><strong>DfE asset register</strong> (schools and trusts): the 24 columns of the DfE asset register template, in its order and with its
+    headings, so you can paste it straight into the template. Decommissioned and disposed assets are included.
+    ITAM fills in DfE's asset types (Laptop, Desktop PC, Tablet, Switch, Wireless access point ...), its statuses
+    (Active, Being repaired, Decommissioned, To be disposed of, Disposed of), who decommissioned or disposed of an
+    asset and when, the last stocktake check, the replacement date and whether it is overdue, and when the asset
+    becomes unsupported (the earlier of its model's and its operating system's end of support). The template has no
+    school column: in a trust, export one school at a time (pick the school on the dashboard first).</li>
+<li><strong>Everything (can be imported back)</strong>: every field with ITAM's own column names, as the CSV import reads them.</li>
+</ul>
+<p><strong>For a helpdesk</strong>: ready-made layouts in the import format of six helpdesks: Autotask PSA, HaloITSM / HaloPSA,
+  Freshservice, ManageEngine ServiceDesk Plus, Jira Service Management (Assets) and ConnectWise PSA. Freshservice
+  and ServiceDesk Plus take one file per asset type, so they download as a ZIP with a CSV for each type. Each row
+  carries the asset tag and, where the helpdesk has room for it, an <strong>ITAM link</strong> that opens the asset in ITAM.
+  Helpdesks are often set up differently, so check the headings against your helpdesk's own import template
+  before the first import; if they differ, change the headings and save the layout under your own name.
+- <strong>Fields</strong>: add fields from the right; on the left, put them in order with the arrows, take them out with ✕, and
+  type your own heading over ITAM's (leave it empty to keep ITAM's).
+- <strong>Which assets</strong>: every asset in the list, or only those with a warranty, support or replacement date coming up
+  within a year (or already passed).
+- <strong>Dates as</strong>: day/month/year (31/12/2026) or year-month-day (2026-12-31).
+- <strong>Save layout</strong> (editors): give it a name to keep it for next time. Saved layouts are shared by everyone who can
+  export. A ready-made layout cannot be changed, but you can change its fields and save it under a new name.</p>
+<p><strong>Download CSV</strong> gives a plain file for Excel or another program. <strong>Download Excel</strong> gives an Excel workbook: the
+same columns with real dates and pounds (so Excel can sort and add them up), a total under each cost column, the
+headings kept at the top with a filter on each, and an <strong>About</strong> sheet with your organisation, the filters, who made
+it and when (the helpdesk layouts that split by type give a sheet for each asset type). <strong>Download PDF</strong> (ITAM Pro and
+the Education editions; CSV and Excel are free) gives a report to print or send: A4 landscape, with the
+layout's name as the title (or the name you typed), your organisation, the filters, who made it and when, the
+headings repeated on every page, a total under each cost column, and page numbers. A PDF holds up to 25 columns; the
+<strong>Everything</strong> layout is for importing back into ITAM, so it is CSV only.</p>
+<p><strong>Other lists</strong> use the same window, with their own ready-made layouts:</p>
+<table>
+<thead>
+<tr>
+<th>Where</th>
+<th>Export button</th>
+<th>Ready-made layouts</th>
+<th>Who can export</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Settings → Import &amp; Export</td>
+<td><strong>Export licences…</strong></td>
+<td>Licence register, Licence renewals (ending or to cancel within 90 days), Seats, Everything (can be imported back; never licence keys)</td>
+<td>Editors and auditors</td>
+</tr>
+<tr>
+<td>Disposals</td>
+<td><strong>Export the disposal report…</strong></td>
+<td>Disposal report, WEEE and data destruction</td>
+<td>Everyone (their own schools)</td>
+</tr>
+<tr>
+<td>A stocktake</td>
+<td><strong>Export (CSV, Excel or PDF)…</strong></td>
+<td>Stocktake results, Stocktake problems (anything not simply found)</td>
+<td>Everyone who can open it</td>
+</tr>
+<tr>
+<td>Hardware Models</td>
+<td>the export button</td>
+<td>Hardware models, Models out of support</td>
+<td>Editors</td>
+</tr>
+<tr>
+<td>Change log</td>
+<td>the export button</td>
+<td>Change log (follows the change log's search, action, person and dates)</td>
+<td>Administrators and auditors who see every school</td>
+</tr>
+</tbody>
+</table>
+<p>The CSV opens straight in Excel, £ signs and accents included. Cost columns are only offered to people with <strong>Can
+see costs</strong>, and in a trust each person exports only the assets of their own schools. A value that a spreadsheet
+could run as a formula is saved with an apostrophe in front, so it stays plain text.</p>
 <h2 id="reviewing-discovered-devices">Reviewing discovered devices</h2>
 <p>(editor) After a network scan, found devices wait for review. Administrators open it from <strong>Settings →
 Discovery → Staged Devices → Review &amp; Import to Inventory</strong>; after a scheduled scan, editors and
@@ -567,6 +675,6 @@ forever; 2 years at first).</li>
 </ul>
 <div class="pager"><a href="02-Installation-and-Configuration.html">&larr; 2. Installation &amp; Configuration</a><a href="04-Troubleshooting.html">4. Troubleshooting &rarr;</a></div>
 </main>
-<footer>ITAM 2.9.5 · Microsoft Store version · CJW Apps · cjw-apps@cwink.com · apps.cwink.com</footer>
+<footer>ITAM 2.9.6 · Microsoft Store version · CJW Apps · cjw-apps@cwink.com · apps.cwink.com</footer>
 </body>
 </html>
