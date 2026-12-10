@@ -1,6 +1,6 @@
 ---
 title: CJW Apps — Refund Policy
-description: The 30-day money-back guarantee for CJW-Apps ITAM Download version licence keys bought through Paddle.
+description: The 30-day money-back guarantee for ITAM Download version licence keys bought through Paddle.
 ---
 
 # CJW Apps — Refund Policy
@@ -9,7 +9,7 @@ description: The 30-day money-back guarantee for CJW-Apps ITAM Download version 
 
 ## 30-day money-back guarantee
 
-If you are not happy with a CJW-Apps ITAM licence key you bought from us,
+If you are not happy with an ITAM licence key you bought from us,
 you can have a **full refund within 30 days** of the payment. You do not
 need to give a reason. This applies to new purchases, renewals and
 upgrades.

@@ -11,7 +11,7 @@ answer quickly.
 
 - [Entertainment apps](#entertainment-apps): Audiobook Library, eBook AI
   Reader and eBook Library
-- [CJW-Apps ITAM](#cjw-apps-itam)
+- [ITAM](#cjw-apps-itam)
 
 ## <img class="heading-icon" src="assets/brand/cjw-entertainment-icon.svg" alt="" width="30" height="30">Entertainment apps
 
@@ -70,7 +70,7 @@ the file type and what you see.
 </details>
 </div>
 
-## <img class="heading-icon" src="assets/brand/cjw-business-icon.svg" alt="" width="30" height="30">CJW-Apps ITAM
+## <img class="heading-icon" src="assets/brand/cjw-business-icon.svg" alt="" width="30" height="30">ITAM {#cjw-apps-itam}
 
 **Read the ITAM guides** for your version:
 [Microsoft Store version](itam/guides/) (Getting Started, Installation &
@@ -166,6 +166,6 @@ folder helps; it never contains passwords or keys.
 - [eBook AI Reader](ebook-ai-reader/privacy.html)
 - [eBook Library](ebook-library/privacy.html)
 - [TTS Voice Studio](tts-voice-studio/privacy.html)
-- [CJW-Apps ITAM](itam/privacy.html)
+- [ITAM](itam/privacy.html)
 
 [All apps](./)
