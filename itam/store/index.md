@@ -1,20 +1,20 @@
 ---
-title: "CJW-Apps ITAM Microsoft Store version: IT asset management for small businesses"
+title: "IT Asset Management by CJW Apps, Microsoft Store version: for start-ups and small businesses"
 description: IT asset management for start-ups and small businesses, from the Microsoft Store. Find, label and track every device and software licence, kept on your own PC. Free for up to 50 assets; ITAM Pro £44.99 a month or £454.99 a year, with a 30-day free trial.
 ---
 
-<p class="crumbs"><a href="../../business/"><img class="crumb-icon" src="../../assets/brand/cjw-business-icon.svg" alt="" width="18" height="18">Business</a> › <a href="../">CJW-Apps ITAM</a> › Microsoft Store version</p>
+<p class="crumbs"><a href="../../business/"><img class="crumb-icon" src="../../assets/brand/cjw-business-icon.svg" alt="" width="18" height="18">Business</a> › <a href="../">ITAM</a> › Microsoft Store version</p>
 
 # <img class="title-icon app-icon" src="../../assets/icons/itam.png?v=2" alt="" width="60" height="60">ITAM: Microsoft Store version
 
 **IT asset management for start-ups and small businesses that have outgrown a spreadsheet.**
 Know what you own, who uses it, where it is, what it cost and when it needs replacing, with every record kept on
-your own Windows PC. No account with us, no ads and no tracking.
+your own Windows PC. No ITAM account, no ads and no tracking.
 
 Free for up to 50 assets. Install it from the Microsoft Store and start straight away; updates arrive
 automatically.
 
-<p>{% include ms-store.html id="9N828LN3WS8V" name="CJW-Apps ITAM" %}</p>
+<p>{% include ms-store.html id="9N828LN3WS8V" name="IT Asset Management by CJW Apps" %}</p>
 
 <div class="shots">
   <figure><a href="../guides/images/02-dashboard.png"><img src="../guides/images/02-dashboard.png" alt="The dashboard: assets, warranties and licences at a glance" loading="lazy" width="720" height="450"></a><figcaption>See what needs attention</figcaption></figure>
@@ -66,7 +66,7 @@ Press a picture to see it full size.
 <div class="callouts">
   <div class="callout"><strong>Every import is reviewed first</strong><p>Network scans, CSV files, Intune and Google Workspace: you see what would be added or changed before anything is saved.</p></div>
   <div class="callout"><strong>Nothing is deleted or locked</strong><p>If Pro ends, ITAM goes back to the free version. All your data stays viewable and exportable.</p></div>
-  <div class="callout"><strong>Your data stays on your PC</strong><p>No account with us and no cloud of ours. Back it up to any folder you choose.</p></div>
+  <div class="callout"><strong>Your data stays on your PC</strong><p>No ITAM account and no cloud of ours. Back it up to any folder you choose.</p></div>
 </div>
 
 ## New in version 2.9.5
@@ -87,7 +87,7 @@ Press a picture to see it full size.
 (HTTPS), with their own accounts.</p>
 </details>
 <details><summary>Is my data sent to the cloud?</summary>
-<p>No. Your records stay in a database on your own PC, and there is no account with us. Apart from the Microsoft
+<p>No. Your records stay in a database on your own PC, and there is no ITAM account. Apart from the Microsoft
 Store's own licence check, ITAM only goes online for things you switch on, such as Sign in with Microsoft or
 Google, Intune and Google Workspace imports, and the monthly lifecycle list in Pro.</p>
 </details>
@@ -122,12 +122,12 @@ The guides for the Microsoft Store version:
 - [Troubleshooting](../guides/04-Troubleshooting.html): the questions
   asked most.
 
-<p>{% include ms-store.html id="9N828LN3WS8V" name="CJW-Apps ITAM" %}</p>
+<p>{% include ms-store.html id="9N828LN3WS8V" name="IT Asset Management by CJW Apps" %}</p>
 
 ## Need more?
 
-For several schools in one ITAM, a yearly licence key with an invoice, a
-Windows service on a server, or where the Microsoft Store is blocked, see
-the [Download version](../download/).
+**Schools and trusts** use the [Download version](../download/), with the Education and Education Trust
+editions. It is also the one for a yearly licence key with an invoice, a Windows service on a server, or where the
+Microsoft Store is blocked.
 
-[CJW-Apps ITAM](../) · [Download version](../download/) · [Privacy policy](../privacy.html) · [Support](../../support.html) · [Contact](../../contact.html)
+[ITAM](../) · [Download version](../download/) · [ITAM privacy policy](../privacy.html) · [Support](../../support.html) · [Contact](../../contact.html)
