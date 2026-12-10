@@ -1,15 +1,14 @@
 ---
-title: CJW-Apps ITAM - IT Asset Management (ITAM) software for Windows
-description: CJW-Apps ITAM is IT asset management (ITAM) software for Windows that keeps your hardware and software licence register on your own PC. Microsoft Store version for small businesses, free for up to 50 assets; Download version for SMEs, schools and trusts.
+title: IT Asset Management by CJW Apps (ITAM) - IT asset management software for Windows
+description: IT Asset Management by CJW Apps (ITAM) is IT asset management software for Windows that keeps your hardware and software licence register on your own PC. Microsoft Store version for small businesses, free for up to 50 assets; Download version for SMEs, schools and trusts.
 ---
 
-<p class="crumbs"><a href="../business/"><img class="crumb-icon" src="../assets/brand/cjw-business-icon.svg" alt="" width="18" height="18">Business</a> › CJW-Apps ITAM</p>
+<p class="crumbs"><a href="../business/"><img class="crumb-icon" src="../assets/brand/cjw-business-icon.svg" alt="" width="18" height="18">Business</a> › ITAM</p>
 
-# <img class="title-icon app-icon" src="../assets/icons/itam.png?v=2" alt="" width="60" height="60">CJW-Apps ITAM
+# <img class="title-icon app-icon" src="../assets/icons/itam.png?v=2" alt="" width="60" height="60">IT Asset Management by CJW Apps
 
-IT Asset Management that stays on your own PC. A register of your
-hardware and software licences on **Windows**. No account with us, no
-cloud of ours: your inventory is stored locally.
+**ITAM** is IT asset management that stays on your own PC: a register of your
+hardware and software licences on **Windows**. No ITAM account and no cloud of ours: your inventory is stored locally.
 
 **Two versions:** the [Microsoft Store version](#microsoft-store-version)
 for starters and small businesses, and the [Download version](#download-version)
@@ -36,7 +35,7 @@ Press a picture to see it full size.
 <div class="callouts">
   <div class="callout"><strong>Every import is reviewed first</strong><p>Network scans, CSV files, Intune and Google Workspace: you see what would be added or changed before anything is saved.</p></div>
   <div class="callout"><strong>Nothing is deleted or locked</strong><p>If Pro or a licence key ends, ITAM goes back to the free version. All your data stays viewable and exportable.</p></div>
-  <div class="callout"><strong>Your data stays on your PC</strong><p>No account with us and no cloud of ours. Back it up to any folder you choose.</p></div>
+  <div class="callout"><strong>Your data stays on your PC</strong><p>No ITAM account and no cloud of ours. Back it up to any folder you choose.</p></div>
 </div>
 
 ## Which version?
@@ -48,10 +47,10 @@ Press a picture to see it full size.
 | **For** | Starters and small businesses | SMEs, schools and school trusts |
 | **Install** | From the Microsoft Store, in a minute | By your IT team: on one PC, or as a Windows service on a server |
 | **Updates** | Automatic, through the Store | You choose when to install them |
-| **Paying** | Monthly or yearly, through your Microsoft account | A yearly licence key, with an invoice |
+| **Paying** | £44.99 a month or £454.99 a year, through your Microsoft account | A yearly licence key, with an invoice (through Paddle; 30-day refund) |
 | **Free** | Up to 50 assets | Up to 50 assets |
 | **Try it first** | A 30-day free trial of ITAM Pro | A free 30-day demo key for any edition, sent straight away |
-| **Schools** | No: for organisations | One school, or a trust with several schools |
+| **Schools and trusts** | Use the Download version (Education editions) | One school, or a trust with several schools |
 | **Available** | [Now](https://apps.microsoft.com/detail/9N828LN3WS8V) | [Now](download/): download it free, or [get a demo key](download/demo.html) |
 
 </div>
@@ -60,13 +59,14 @@ Press a picture to see it full size.
 
 For starters and small businesses: install it from the Microsoft Store and
 start straight away. Free for up to 50 assets; ITAM Pro removes the limit
-and adds Microsoft Intune and Google Workspace device imports, from £44.99
-a month with a 30-day free trial.
+and adds Microsoft Intune and Google Workspace device imports, stocktakes, photos and files, disposal records
+and monthly lifecycle updates, for £44.99 a month or £454.99 a year, with a 30-day free trial.
 
-<p>{% include ms-store.html id="9N828LN3WS8V" name="CJW-Apps ITAM" %}
+<p>{% include ms-store.html id="9N828LN3WS8V" name="IT Asset Management by CJW Apps" %}
 <a class="btn ghost" href="store/">Editions and prices</a>
 <a class="btn ghost" href="guides/">Guides</a>
-{% if site.g2_url != "" %}<a class="btn ghost" href="{{ site.g2_url }}">Listed on G2</a>{% endif %}</p>
+{% if site.g2_url != "" %}<a class="btn ghost" href="{{ site.g2_url }}">Listed on G2</a>{% endif %}
+{% if site.sourceforge_url != "" %}<a class="btn ghost" href="{{ site.sourceforge_url }}">Reviews on SourceForge</a>{% endif %}</p>
 
 ## Download version
 
@@ -117,4 +117,4 @@ Try everything first with a free 30-day demo key for any edition.
 - Share it with colleagues on your network over HTTPS.
 - A change log, automatic sign-out and scheduled backups.
 
-[Microsoft Store version](store/) · [Download version](download/) · [Privacy policy](privacy.html) · [Support](../support.html) · [Contact](../contact.html) · [Business apps](../business/) · [All CJW Apps](../)
+[Microsoft Store version](store/) · [Download version](download/) · [ITAM privacy policy](privacy.html) · [Support](../support.html) · [Contact](../contact.html) · [Business apps](../business/) · [All CJW Apps](../)

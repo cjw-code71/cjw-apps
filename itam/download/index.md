@@ -1,9 +1,9 @@
 ---
-title: "CJW-Apps ITAM Download version: IT asset management for SMEs, schools and trusts"
-description: The Download version of CJW-Apps ITAM for SMEs, schools and school trusts. Free for up to 50 assets; Pro, Education and Education Trust editions with a yearly licence key.
+title: "IT Asset Management by CJW Apps, Download version: for SMEs, schools and trusts"
+description: The Download version of IT Asset Management by CJW Apps (ITAM) for SMEs, schools and school trusts. Free for up to 50 assets; Pro, Education and Education Trust editions with a yearly licence key.
 ---
 
-<p class="crumbs"><a href="../../business/"><img class="crumb-icon" src="../../assets/brand/cjw-business-icon.svg" alt="" width="18" height="18">Business</a> › <a href="../">CJW-Apps ITAM</a> › Download version</p>
+<p class="crumbs"><a href="../../business/"><img class="crumb-icon" src="../../assets/brand/cjw-business-icon.svg" alt="" width="18" height="18">Business</a> › <a href="../">ITAM</a> › Download version</p>
 
 # <img class="title-icon app-icon" src="../../assets/icons/itam.png?v=2" alt="" width="60" height="60">ITAM: Download version
 
@@ -73,7 +73,7 @@ schools £549.
 <div class="callouts">
   <div class="callout"><strong>Every import is reviewed first</strong><p>Network scans, CSV files, Intune and Google Workspace: you see what would be added or changed before anything is saved.</p></div>
   <div class="callout"><strong>Nothing is deleted or locked</strong><p>If a licence key ends, ITAM goes back to the free version. All your data stays viewable and exportable.</p></div>
-  <div class="callout"><strong>Your data stays on your PC</strong><p>No account with us and no cloud of ours. Back it up to any folder you choose.</p></div>
+  <div class="callout"><strong>Your data stays on your PC</strong><p>No ITAM account and no cloud of ours: your email is only used to send your key. Back it up to any folder you choose.</p></div>
 </div>
 
 ## New in version 2.9.5
@@ -95,7 +95,9 @@ schools £549.
   Education or Education Trust), emailed to you straight away. One for
   each person and organisation. Try it on your own system before you buy
   the yearly licence.
-- **Paid editions:** a yearly key, with an invoice{% if site.paddle.env == "production" %}: [buy it here](buy.html) and it is emailed to you a few minutes after you pay{% endif %}. Enter it in ITAM's
+- **Paid editions:** a yearly key, with an invoice{% if site.paddle.env == "production" %}: [buy it here](buy.html) and it is emailed to you a few minutes after you pay{% endif %}.
+  Payment is through Paddle, our reseller, who handles the invoice and VAT. If it is not right for you, you can
+  have a [full refund within 30 days](../../refund.html). Enter it in ITAM's
   About page: the features switch on at once, with no reinstall and no
   data to move.
 - **Upgrading:** a new key replaces the old one, with credit for the
@@ -129,7 +131,7 @@ Microsoft or Google, Intune and Google Workspace imports, and the monthly lifecy
 imported as a file on a PC without internet).</p>
 </details>
 <details><summary>Where is our data kept?</summary>
-<p>In a database on your own PC or server. There is no account with us and no cloud of ours. See
+<p>In a database on your own PC or server. There is no ITAM account and no cloud of ours; your email is only used to send keys and invoices. See
 <a href="../data-protection.html">how ITAM handles personal data</a>.</p>
 </details>
 <details><summary>Can we start free and buy later?</summary>
@@ -147,4 +149,4 @@ exportable.</p>
 The Download version has its [own guides](guides/): installing it,
 running it as a Windows service, licence keys, and schools and trusts.
 
-[CJW-Apps ITAM](../) · [Microsoft Store version](../store/) · [Privacy policy](../privacy.html) · [Support](../../support.html) · [Contact](../../contact.html)
+[ITAM](../) · [Microsoft Store version](../store/) · [ITAM privacy policy](../privacy.html) · [Support](../../support.html) · [Contact](../../contact.html)
