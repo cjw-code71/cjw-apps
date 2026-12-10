@@ -1,11 +1,11 @@
 ---
-title: CJW-Apps ITAM — Data protection for schools and trusts
-description: How CJW-Apps ITAM handles personal data under UK GDPR, for data protection officers in schools, trusts and businesses.
+title: ITAM — Data protection for schools and trusts
+description: How ITAM handles personal data under UK GDPR, for data protection officers in schools, trusts and businesses.
 ---
 
-<p class="crumbs"><a href="../business/"><img class="crumb-icon" src="../assets/brand/cjw-business-icon.svg" alt="" width="18" height="18">Business</a> › <a href="./">CJW-Apps ITAM</a> › Data protection</p>
+<p class="crumbs"><a href="../business/"><img class="crumb-icon" src="../assets/brand/cjw-business-icon.svg" alt="" width="18" height="18">Business</a> › <a href="./">ITAM</a> › Data protection</p>
 
-# CJW-Apps ITAM — Data protection
+# ITAM — Data protection
 
 *CJW Apps · Last updated 1 December 2026*
 

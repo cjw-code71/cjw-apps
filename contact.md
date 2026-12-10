@@ -22,7 +22,7 @@ The buttons open your email app with the details we need already listed.
 ## So we can help quickly, please say
 
 - which app it is about: Audiobook Library, eBook AI Reader, eBook Library
-  or CJW-Apps ITAM;
+  or ITAM;
 - the version, shown in the app under **About**;
 - for the book apps, whether you use Android or Windows;
 - what you did, what you expected and what happened instead. A
@@ -33,7 +33,7 @@ them.
 
 ## <img class="heading-icon" src="assets/brand/cjw-business-icon.svg" alt="" width="30" height="30">Business enquiries
 
-For CJW-Apps ITAM (questions about Pro, using it across several sites, or
+For ITAM (questions about Pro, using it across several sites, or
 a demonstration copy) use the same address and put **ITAM** in the
 subject.
 

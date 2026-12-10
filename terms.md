@@ -1,6 +1,6 @@
 ---
 title: CJW Apps — Terms and Conditions
-description: Terms for buying a CJW-Apps ITAM Download version licence key from CJW Apps through Paddle.
+description: Terms for buying an ITAM Download version licence key from CJW Apps through Paddle.
 ---
 
 # CJW Apps — Terms and Conditions
@@ -8,7 +8,7 @@ description: Terms for buying a CJW-Apps ITAM Download version licence key from 
 *Last updated 9 December 2026*
 
 These terms cover buying a licence key for the **Download version of
-CJW-Apps ITAM** (Pro, Education or Education Trust). Please read them
+IT Asset Management by CJW Apps (ITAM)** (Pro, Education or Education Trust). Please read them
 before you buy. By buying a licence key you agree to them.
 
 ## Who we are
