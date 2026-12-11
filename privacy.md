@@ -1,10 +1,11 @@
 ---
 title: CJW Apps — Privacy Policy
+description: "CJW Apps privacy policy: we collect nothing. No account with us, no analytics, no ads, and how the book apps use OneDrive and Google Drive."
 ---
 
 # CJW Apps — Privacy Policy
 
-*Last updated 3 December 2026*
+*Last updated 11 December 2026*
 
 This policy covers the apps published by CJW Apps:
 [Audiobook Library](audiobook-library/), [eBook AI Reader](ebook-ai-reader/),
@@ -24,16 +25,23 @@ analytics, no advertising and no server of ours that your data goes to.
 Everything the apps keep is stored only on your phone or PC: your library
 (books and audiobooks, their covers, details and chapters), reading and
 listening positions, bookmarks and notes, your settings, anything you
-download, sign-in tokens for OneDrive and Google Drive and passwords for
-catalogues you add (in your system's secure storage), and a small
-diagnostic log that never contains tokens or passwords. Uninstalling an app
+download, sign-in tokens for OneDrive (and for Google Drive, if you connected
+it in an earlier version) and passwords for catalogues you add (in your
+system's secure storage), and a small diagnostic log that never contains tokens or passwords. Uninstalling an app
 removes all of it.
 
 ## Your cloud storage (OneDrive, Google Drive)
 
-The apps sign in to Microsoft and Google as **CJW Apps**. You sign in on
-Microsoft's or Google's own page; the apps never see your password. They
-then:
+**Google Drive:** since 7 December 2026 the apps no longer sign in to
+Google Drive themselves. Use Google's own app instead (the Google Drive app on
+Android, or Google Drive for desktop on Windows) and add its folder like any
+other folder: the apps then only see the books in it as files on your device.
+If you connected Google Drive in an earlier version, that connection keeps
+working until you disconnect it, and what follows applies to it too.
+
+The apps sign in to Microsoft (and, for connections made in an earlier
+version, Google) as **CJW Apps**. You sign in on Microsoft's or Google's
+own page; the apps never see your password. They then:
 
 - **read** the files and folders you choose, to add books and audiobooks
   to your library, show their covers and details, and play or open them;
@@ -52,9 +60,10 @@ Microsoft or Google account settings.
 ## Google user data
 
 This section describes exactly how Audiobook Library, eBook AI Reader and
-eBook Library handle data from your Google Account when you connect Google
-Drive (permission: "See, edit, create and delete all of your Google Drive
-files").
+eBook Library handle data from your Google Account if you connected Google
+Drive in an earlier version, before 7 December 2026 (permission: "See,
+edit, create and delete all of your Google Drive files"). New connections use Google's own apps instead (see above), so the
+apps then receive no Google user data.
 
 **Data accessed.** Your Google Account's name and email address (only to
 show which account is connected); the names, folders, sizes, dates and IDs

@@ -1,5 +1,6 @@
 ---
 title: eBook AI Reader — My voices
+description: "Hear the six natural voices included with eBook AI Reader: UK, US and Australian English, female and male, running offline on your device."
 ---
 
 <p class="crumbs"><a href="../entertainment/"><img class="crumb-icon" src="../assets/brand/cjw-entertainment-icon.svg" alt="" width="18" height="18">Entertainment</a> › <a href="./">eBook AI Reader</a> › Voices</p>

@@ -1,5 +1,6 @@
 ---
 title: eBook AI Reader - eBook Reader That Reads Aloud, Android and Windows
+description: "Ebook reader that reads aloud in natural AI voices that run offline, or in your own. ePub, Kindle, PDF and more, with a tidy library. Free, one-off Pro."
 ---
 
 <p class="crumbs"><a href="../entertainment/"><img class="crumb-icon" src="../assets/brand/cjw-entertainment-icon.svg" alt="" width="18" height="18">Entertainment</a> › eBook AI Reader</p>
@@ -45,7 +46,8 @@ Windows, with free classics from Project Gutenberg.
 - ePub, Kindle (MOBI, AZW, AZW3, without DRM), PDF, FB2, Word (DOCX), RTF,
   text and HTML
 - Add single books, whole folders (kept up to date), or books from
-  OneDrive and Google Drive
+  OneDrive; Google Drive through the Google Drive app (Android) or Google
+  Drive for desktop (Windows)
 - Open a book from your file manager or browser with "Open with"
 - Free books: Project Gutenberg, Wikisource, Standard Ebooks, and your own
   OPDS catalogues such as Calibre
@@ -88,8 +90,8 @@ No subscription: try it free for 7 days, then buy it once in the app.
 
 ## Private by design
 
-No account, no ads, no tracking. You sign in to Microsoft or Google on
-their own pages, and your books and reading stay on your device.
+No account, no ads, no tracking. You sign in to Microsoft on its own
+page (Google Drive works through Google's own app), and your books and reading stay on your device.
 
 [Privacy policy](privacy.html) · [Support](../support.html) · [Contact](../contact.html) ·
 [All apps](../)

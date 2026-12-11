@@ -1,5 +1,6 @@
 ---
 title: CJW Apps - Audiobook, eBook and IT Asset Management Apps
+description: "Privacy-first apps from CJW Apps: audiobook and ebook apps with offline AI voices, a voice studio for Windows, and IT asset management. No ads, no tracking."
 ---
 
 <div class="hero">
@@ -11,7 +12,7 @@ title: CJW Apps - Audiobook, eBook and IT Asset Management Apps
   <div class="card">
     <div class="division"><img src="assets/brand/cjw-entertainment-icon.svg" alt="" width="44" height="44"><p class="eyebrow">Entertainment</p></div>
     <h2><a href="entertainment/">For people with a lot of books</a></h2>
-    <p>Audiobooks and ebooks on Android and Windows. Your library stays on your device.</p>
+    <p>Audiobooks and ebooks on Windows, with Android coming soon. Your library stays on your device.</p>
     <div class="app-list">
       <div class="icon-row"><a href="audiobook-library/"><img src="assets/icons/audiobook-library.png" alt="" width="30" height="30">Audiobook Library</a></div>
       <p class="app-note">Your audiobooks from OneDrive, Google Drive or your device, with a player made for audiobooks.</p>
@@ -22,7 +23,7 @@ title: CJW Apps - Audiobook, eBook and IT Asset Management Apps
       <div class="icon-row"><a href="tts-voice-studio/"><img src="assets/icons/tts-voice-studio.png" alt="" width="30" height="30">TTS Voice Studio</a></div>
       <p class="app-note">Make your own voices, and turn books and any text into audiobooks, on your PC (Windows).</p>
     </div>
-    <p class="platform">Android and Windows · Free to start, optional one-off Pro</p>
+    <p class="platform">Windows · Android coming soon · Free to start, optional one-off Pro</p>
     <div class="card-actions"><a class="btn" href="entertainment/">See the Entertainment apps</a></div>
   </div>
   <div class="card">
@@ -42,21 +43,26 @@ title: CJW Apps - Audiobook, eBook and IT Asset Management Apps
 ## How the book apps use Google Drive
 
 For Audiobook Library, eBook AI Reader and eBook Library only (ITAM does not
-use Google Drive). If you choose to connect Google Drive, the apps read and,
-only when you ask, update the books you keep there. Your files go straight
-between your device and Google, never through a server of ours, and are not
-used for advertising, sold or shared. See the [privacy policy](privacy.html).
+use Google Drive). The apps don't sign in to Google Drive themselves: use
+Google's own app (the Google Drive app on Android, or Google Drive for
+desktop on Windows) and add its folder in the app like any other folder.
+Your books then come to your device through Google's app, never through a
+server of ours. See the [privacy policy](privacy.html).
 
 <details markdown="1">
-<summary>What the apps read and write</summary>
+<summary>If you connected Google Drive in an earlier version</summary>
+
+Before 7 December 2026 the apps could sign in to Google Drive. A connection
+made then keeps working until you disconnect it:
 
 - **Reading:** the apps list the folders you browse and read the files you
   add, so they can show covers and details, and play or open your books.
 - **Writing:** only when you ask, the apps save a book's details back into its
   original file (and, for audiobooks, its cover and chapters).
 
-You can disconnect in the app at any time, or remove CJW Apps' access in
-your Google Account.
+Your files go straight between your device and Google, and are not used for
+advertising, sold or shared. You can disconnect in the app at any time, or
+remove CJW Apps' access in your Google Account.
 
 </details>
 

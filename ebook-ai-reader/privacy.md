@@ -1,12 +1,13 @@
 ---
 title: eBook AI Reader — Privacy Policy
+description: "eBook AI Reader privacy policy: what the app keeps on your device, reading aloud offline, and your cloud storage. CJW Apps collects nothing."
 ---
 
 <p class="crumbs"><a href="../entertainment/"><img class="crumb-icon" src="../assets/brand/cjw-entertainment-icon.svg" alt="" width="18" height="18">Entertainment</a> › <a href="./">eBook AI Reader</a> › Privacy policy</p>
 
 # eBook AI Reader — Privacy Policy
 
-*CJW Apps · Last updated 1 December 2026*
+*CJW Apps · Last updated 11 December 2026*
 
 eBook AI Reader is an ebook reader for Android and Windows that can read
 books aloud. This policy explains what the app does with your
@@ -22,8 +23,9 @@ Everything the app keeps is stored only on your phone or PC:
 - reading positions, bookmarks and their notes, and your settings;
 - the natural voice and My voices, if you download them, and any voice
   files you add to My voices;
-- sign-in tokens for OneDrive and Google Drive, and passwords for any OPDS
-  catalogues you add, in your system's secure storage;
+- sign-in tokens for OneDrive (and for Google Drive, if you connected it
+  in an earlier version), and passwords for any OPDS catalogues you add,
+  in your system's secure storage;
 - a small diagnostic log, which never contains sign-in tokens or
   passwords. It stays on the device.
 
@@ -41,6 +43,13 @@ stay on your device. Your device's speech engine is
 provided by its maker, whose own policies apply.
 
 ## Your cloud storage (OneDrive, Google Drive)
+
+**Google Drive:** since 7 December 2026 the app no longer signs in to
+Google Drive itself. Use Google's own app instead (the Google Drive app on
+Android, or Google Drive for desktop on Windows) and add its folder like any
+other folder: the app then only sees the books in it as files on your device.
+If you connected Google Drive in an earlier version, that connection keeps
+working until you disconnect it, and what follows applies to it too.
 
 If you connect OneDrive or Google Drive, you sign in on Microsoft's or
 Google's own page; the app never sees your password. The app then:

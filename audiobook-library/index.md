@@ -1,5 +1,6 @@
 ---
 title: Audiobook Library Player - Audiobook App for Android and Windows
+description: "Audiobook player for big collections: streams from OneDrive, reads chapters and covers, free LibriVox classics, smart rewind and sleep timer. Free, one-off Pro."
 ---
 
 <p class="crumbs"><a href="../entertainment/"><img class="crumb-icon" src="../assets/brand/cjw-entertainment-icon.svg" alt="" width="18" height="18">Entertainment</a> › Audiobook Library</p>
@@ -9,9 +10,14 @@ title: Audiobook Library Player - Audiobook App for Android and Windows
 **All your audiobooks in one place — streamed straight from your cloud.**
 
 Audiobook Library brings together the audiobooks on your phone or PC and in
-your OneDrive and Google Drive, and plays them without downloading whole
+your OneDrive (and Google Drive, through Google's own app), and plays them without downloading whole
 books first. Built for big collections: thousands of books, tens of
 thousands of files. For Android and Windows.
+
+<div class="callout" markdown="1">
+**Want to make your own audiobooks?** [TTS Voice Studio](../tts-voice-studio/) (Windows) turns ePubs, Word
+documents, PDFs and any text into audiobooks, with an MP3 per chapter or an M4B, ready to play here.
+</div>
 
 ## Get it
 
@@ -38,7 +44,8 @@ Windows, with free LibriVox audiobooks.
 
 ## Your library, sorted for you
 
-- Add a folder or connect OneDrive / Google Drive: books are found
+- Add a folder (Google Drive too, through Google's own app) or connect
+  OneDrive: books are found
   automatically. A folder of MP3s becomes one book, each M4B is a book, and
   CD and disc folders are merged
 - Covers, titles, authors, narrators and chapters are read from your files,
@@ -83,8 +90,8 @@ No subscription: try it free for 7 days, then buy it once in the app.
 
 ## Private by design
 
-No account, no ads, no tracking. You sign in to Microsoft or Google on
-their own pages, and your files are only changed when you ask.
+No account, no ads, no tracking. You sign in to Microsoft on its own
+page (Google Drive works through Google's own app), and your files are only changed when you ask.
 
 [Privacy policy](privacy.html) · [Support](../support.html) · [Contact](../contact.html) ·
 [All apps](../)

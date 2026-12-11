@@ -1,5 +1,6 @@
 ---
 title: TTS Voice Studio - Make Your Own Voices and Turn Books into Audiobooks, for Windows
+description: "Make your own text-to-speech voices from 10 seconds of speech, and turn ePubs, Word and PDF files into audiobooks on your PC, offline. Free, one-off Pro."
 ---
 
 <p class="crumbs"><a href="../entertainment/"><img class="crumb-icon" src="../assets/brand/cjw-entertainment-icon.svg" alt="" width="18" height="18">Entertainment</a> › TTS Voice Studio</p>

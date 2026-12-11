@@ -1,12 +1,13 @@
 ---
 title: Audiobook Library — Privacy Policy
+description: "Audiobook Library privacy policy: what the app keeps on your device and how it uses your cloud storage. CJW Apps collects nothing."
 ---
 
 <p class="crumbs"><a href="../entertainment/"><img class="crumb-icon" src="../assets/brand/cjw-entertainment-icon.svg" alt="" width="18" height="18">Entertainment</a> › <a href="./">Audiobook Library</a> › Privacy policy</p>
 
 # Audiobook Library — Privacy Policy
 
-*CJW Apps · Last updated 1 December 2026*
+*CJW Apps · Last updated 11 December 2026*
 
 Audiobook Library is an audiobook player for Android and Windows. This
 policy explains what the app does with your information. In short: **we
@@ -21,14 +22,21 @@ Everything the app keeps is stored only on your phone or PC:
   descriptions;
 - listening progress, bookmarks and their notes, and your settings;
 - audiobooks you download for offline listening;
-- sign-in tokens for OneDrive and Google Drive, in your system's secure
-  storage;
+- sign-in tokens for OneDrive (and for Google Drive, if you connected it
+  in an earlier version), in your system's secure storage;
 - a small diagnostic log, which never contains your sign-in tokens or
   download links. It stays on the device.
 
 Uninstalling the app removes all of this.
 
 ## Your cloud storage (OneDrive, Google Drive)
+
+**Google Drive:** since 7 December 2026 the app no longer signs in to
+Google Drive itself. Use Google's own app instead (the Google Drive app on
+Android, or Google Drive for desktop on Windows) and add its folder like any
+other folder: the app then only sees the books in it as files on your device.
+If you connected Google Drive in an earlier version, that connection keeps
+working until you disconnect it, and what follows applies to it too.
 
 If you connect OneDrive or Google Drive, you sign in on Microsoft's or
 Google's own page; the app never sees your password. The app then:

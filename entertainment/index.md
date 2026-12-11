@@ -1,13 +1,14 @@
 ---
 title: CJW Apps - Audiobook and eBook Apps for Android and Windows
+description: "Audiobook Library, eBook AI Reader, eBook Library and TTS Voice Studio: free to start, one-off Pro, no subscriptions, no ads. Windows now, Android coming soon."
 ---
 
 <div class="hero">
   <div class="brand-panel"><img src="../assets/brand/cjw-entertainment-logo.svg" alt="CJW Entertainment" width="245" height="80"></div>
   <h1>Apps for people with a lot of books</h1>
-  <p>On Android and Windows. No accounts, no ads, no tracking: your library stays on your device.</p>
+  <p>On Windows, with Android coming soon (in testing now). No accounts, no ads, no tracking: your library stays on your device.</p>
   <p>Free to start, with an optional one-off Pro purchase in each app: no subscriptions. Your books from OneDrive,
-  Google Drive or your device, plus free classics from LibriVox and Project Gutenberg, and your own Calibre
+  Google Drive (through Google's own app) or your device, plus free classics from LibriVox and Project Gutenberg, and your own Calibre
   catalogue.</p>
 </div>
 
@@ -17,7 +18,7 @@ title: CJW Apps - Audiobook and eBook Apps for Android and Windows
       <img class="app-icon" src="../assets/icons/audiobook-library.png" alt="" width="56" height="56">
       <div>
         <h2><a href="../audiobook-library/">Audiobook Library</a></h2>
-        <div class="platform">Android · Windows</div>
+        <div class="platform">Windows · Android coming soon</div>
       </div>
     </div>
     <a href="../audiobook-library/"><img class="card-shot" src="../assets/screenshots/audiobook-library/player.png" alt="Audiobook Library's player" loading="lazy" width="700" height="450"></a>
@@ -36,7 +37,7 @@ title: CJW Apps - Audiobook and eBook Apps for Android and Windows
       <img class="app-icon" src="../assets/icons/ebook-ai-reader.png" alt="" width="56" height="56">
       <div>
         <h2><a href="../ebook-ai-reader/">eBook AI Reader</a></h2>
-        <div class="platform">Android · Windows</div>
+        <div class="platform">Windows · Android coming soon</div>
       </div>
     </div>
     <a href="../ebook-ai-reader/"><img class="card-shot" src="../assets/screenshots/ebook-ai-reader/reader.png" alt="eBook AI Reader reading a book aloud" loading="lazy" width="700" height="450"></a>
@@ -56,7 +57,7 @@ title: CJW Apps - Audiobook and eBook Apps for Android and Windows
       <img class="app-icon" src="../assets/icons/ebook-library.png" alt="" width="56" height="56">
       <div>
         <h2><a href="../ebook-library/">eBook Library</a></h2>
-        <div class="platform">Android · Windows</div>
+        <div class="platform">Windows · Android coming soon</div>
       </div>
     </div>
     <a href="../ebook-library/"><img class="card-shot" src="../assets/screenshots/ebook-library/library.png" alt="eBook Library's library of covers" loading="lazy" width="700" height="450"></a>
@@ -94,17 +95,27 @@ title: CJW Apps - Audiobook and eBook Apps for Android and Windows
 
 ## How the apps use Google Drive
 
-If you choose to connect Google Drive, the apps ask for access to your Drive
-so you can use the audiobooks and ebooks you keep there:
+The apps don't sign in to Google Drive themselves: use Google's own app
+(the Google Drive app on Android, or Google Drive for
+desktop on Windows) and add its folder in the app like any other folder.
+Your books then come to your device through Google's app, never through a
+server of ours. See the [privacy policy](../privacy.html).
+
+<details markdown="1">
+<summary>If you connected Google Drive in an earlier version</summary>
+
+Before 7 December 2026 the apps could sign in to Google Drive. A connection
+made then keeps working until you disconnect it:
 
 - **Reading:** the apps list the folders you browse and read the files you
   add, so they can show covers and details, and play or open your books.
 - **Writing:** only when you ask, the apps save a book's details back into its
   original file (and, for audiobooks, its cover and chapters).
 
-Your files go straight between your device and Google. They never pass through
-a server of ours, and they aren't used for advertising, sold or shared. You can
-disconnect in the app at any time, or remove CJW Apps' access in your Google
-Account. See the [privacy policy](../privacy.html).
+Your files go straight between your device and Google, and are not used for
+advertising, sold or shared. You can disconnect in the app at any time, or
+remove CJW Apps' access in your Google Account.
+
+</details>
 
 </div>

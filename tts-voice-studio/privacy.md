@@ -1,5 +1,6 @@
 ---
 title: TTS Voice Studio — Privacy Policy
+description: "TTS Voice Studio privacy policy: your recordings, voices and text stay on your PC. CJW Apps collects nothing."
 ---
 
 <p class="crumbs"><a href="../entertainment/"><img class="crumb-icon" src="../assets/brand/cjw-entertainment-icon.svg" alt="" width="18" height="18">Entertainment</a> › <a href="./">TTS Voice Studio</a> › Privacy policy</p>

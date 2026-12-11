@@ -1,5 +1,6 @@
 ---
 title: Support - CJW Apps
+description: "Support for CJW Apps: answers to common questions about the apps, Pro purchases and your data, and how to contact us."
 ---
 
 # Support
@@ -22,8 +23,10 @@ Please say which app and whether you use Android or Windows.
 <details markdown="1">
 <summary>Do I need an account?</summary>
 
-No. The apps have no accounts with us. To use OneDrive or Google Drive you
-sign in to Microsoft or Google on their own pages.
+No. The apps have no accounts with us. To use OneDrive you sign in to
+Microsoft on its own page. For Google Drive, use Google's own app (the
+Google Drive app on Android, or Google Drive for desktop on Windows) and add
+its folder in the app.
 
 </details>
 <details markdown="1">
@@ -36,8 +39,9 @@ storage stay there.
 <details markdown="1">
 <summary>How do I stop the app using my OneDrive or Google Drive?</summary>
 
-Disconnect it in the app (Sources). You can also remove the app's access
-in your Microsoft or Google account settings.
+Disconnect it in the app (Sources), or remove a Google Drive folder you
+added. You can also remove the app's access in your Microsoft or Google
+account settings.
 
 </details>
 <details markdown="1">

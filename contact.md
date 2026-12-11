@@ -1,5 +1,6 @@
 ---
 title: Contact - CJW Apps
+description: "Contact CJW Apps by email for help, questions or feedback about any of our apps."
 ---
 
 # Contact
