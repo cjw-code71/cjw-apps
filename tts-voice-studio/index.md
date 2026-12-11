@@ -61,7 +61,7 @@ as your PC allows:
 - Save an MP3 per chapter (numbered and tagged), one MP3 or WAV, or an M4B
   audiobook with the chapters marked, with the book's cover or a picture of
   your own, starting with the title and author if you like
-- Preview the first paragraph, teach it how to say names and words (My
+- Preview the opening paragraphs, teach it how to say names and words (My
   pronunciations), stop at any time and carry on later from the same sentence
 - How long it takes depends on your PC's processor and memory. On a typical
   PC an hour of audio takes about 10 minutes with a Supertonic narrator,
