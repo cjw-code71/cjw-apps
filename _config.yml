@@ -28,6 +28,10 @@ defaults:
       path: "README.md"
     values:
       sitemap: false
+  - scope:
+      path: "itam/dfe-fact-sheet.pdf"  # the fact sheet now lives on cjw-apps.com; this copy is for old links
+    values:
+      sitemap: false
 
 # Google Play, per app. While an app is in Google's closed test, leave "url" empty: the site shows "in testing" and an
 # email button (people ask, and are added to the tester list in Play Console). When the app is published, put its
