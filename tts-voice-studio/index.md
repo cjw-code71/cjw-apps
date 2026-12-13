@@ -74,7 +74,7 @@ as your PC allows:
 Everything the app makes is an ordinary file that works elsewhere:
 
 - Audiobooks (an MP3 per chapter, or an M4B with chapters and cover) play in
-  [Audiobook Library Player](../audiobook-library/), any audiobook or media
+  [Audiobook Library](../audiobook-library/), any audiobook or media
   player, on your phone or in the car
 - Narrations and audio saved as MP3 or WAV make ready-made voice-overs: drop
   them into videos, slide presentations, podcasts, training courses,
@@ -105,7 +105,7 @@ Please make sure you have the right to use the text you narrate.
 
 - Export any voice as a small voice file and save it anywhere: OneDrive,
   Google Drive, pCloud or a USB stick
-- Add it in eBook AI Reader (Settings › My voices)
+- Add it in eBook AI Reader (Settings › Voices › My voices)
 
 ## Pro (one-off purchase, try it free for 7 days)
 

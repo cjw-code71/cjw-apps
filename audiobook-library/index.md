@@ -1,5 +1,5 @@
 ---
-title: Audiobook Library Player - Audiobook App for Android and Windows
+title: Audiobook Library by CJW Apps - Audiobook Player for Android and Windows
 description: "Audiobook player for big collections: streams from OneDrive, reads chapters and covers, free LibriVox classics, smart rewind and sleep timer. Free, one-off Pro."
 ---
 
@@ -22,7 +22,7 @@ documents, PDFs and any text into audiobooks, with an MP3 per chapter or an M4B,
 ## Get it
 
 - **Android:** {% include google-play.html app="audiobook-library" name="Audiobook Library" style="line" %}
-- **Windows:** in the Microsoft Store, listed as "Audiobook Library Player":
+- **Windows:** in the Microsoft Store, listed as "Audiobook Library by CJW Apps":
 
 <p>{% include ms-store.html id="9NTCNMVBPCNG" name="Audiobook Library" %}</p>
 

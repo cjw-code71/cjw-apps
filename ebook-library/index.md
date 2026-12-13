@@ -1,5 +1,5 @@
 ---
-title: eBook Library Bookshelf - eBook Library and Reader, Android and Windows
+title: eBook Library by CJW Apps - eBook Library and Reader, Android and Windows
 description: "A tidy library and comfortable reader for your ebooks: ePub, Kindle, PDF and more, with covers, series and free classics. Free to start, one-off Pro."
 ---
 
@@ -21,7 +21,7 @@ natural voices that read your books aloud offline. eBook Library is the lighter 
 ## Get it
 
 - **Android:** {% include google-play.html app="ebook-library" name="eBook Library" style="line" %}
-- **Windows:** in the Microsoft Store, listed as "eBook Library Bookshelf":
+- **Windows:** in the Microsoft Store, listed as "eBook Library by CJW Apps":
 
 <p>{% include ms-store.html id="9P23H7S4TF02" name="eBook Library" %}</p>
 
