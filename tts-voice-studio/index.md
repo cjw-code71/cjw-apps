@@ -1,6 +1,6 @@
 ---
 title: TTS Voice Studio - Make Your Own Voices and Turn Books into Audiobooks, for Windows
-description: "Make your own text-to-speech voices from 10 seconds of speech, and turn ePubs, Word and PDF files into audiobooks on your PC, offline. Free, one-off Pro."
+description: "Make your own text-to-speech voices from 10 seconds of speech, turn ePubs, Word and PDF files into audiobooks and translate them, on your PC, offline. Free, one-off Pro."
 ---
 
 <p class="crumbs"><a href="../entertainment/"><img class="crumb-icon" src="../assets/brand/cjw-entertainment-icon.svg" alt="" width="18" height="18">Entertainment</a> › TTS Voice Studio</p>
@@ -14,8 +14,10 @@ audiobooks and voice-overs, right on your PC.**
 - Works offline: nothing is uploaded, ever
 - No graphics card needed: runs on an ordinary PC
 - Just 10 seconds of speech makes a voice
-- **New:** turn an ePub, Word document, PDF or any text into an audiobook or
+- Turn an ePub, Word document, PDF or any text into an audiobook or
   voice-over, in your own voices or narrators in 31 languages
+- **New:** translate books to and from English in 24 languages, on your PC,
+  then narrate them
 
 TTS Voice Studio is the companion app to [eBook AI Reader](../ebook-ai-reader/).
 Create the voices you want your books read in, then hear them in eBook AI
@@ -55,7 +57,8 @@ as your PC allows:
   languages; title pages, contents lists and licence text are left out
 - Read by your own voices and the 34 sample voices (English), or ten
   ready-made narrators in 31 languages (an optional free download). The text
-  is read in the language it is written in: the app does not translate
+  is read in the language it is written in; to hear it in another language,
+  [translate it first](#translate-books-to-and-from-english-on-your-pc-new)
 - Studio quality (slow): an optional download (about 3.3 GB) reads your own
   voices more naturally, copied straight from their recordings. Best on a PC
   with 16 GB of memory
@@ -69,6 +72,31 @@ as your PC allows:
   about 30 minutes with your own voices and 2 to 3 hours in studio quality.
   For a long book, the PC can sleep or shut down when it has finished
 
+## Translate books to and from English, on your PC (new)
+
+- Open an ePub, Word document, PDF or text file, or paste text, and translate
+  it to or from English in 24 languages
+- Nothing is uploaded: the translation runs on your PC, offline once the
+  language's model is downloaded
+- Preview the opening free, in any language, to see how well it reads
+- Translate a whole book chapter by chapter, keeping the chapters, cover and
+  author. Stop at any time and carry on later
+- Check and edit: see each paragraph beside its translation and correct it
+- Narrate the translation, or save it as an ePub, Word document or text file
+- A machine translation, not a professional one: good enough to follow and
+  enjoy, but check names and dialogue before you narrate
+
+Whole books need Pro and the language's translation pack. Each pack covers
+six languages both ways, bought once in the app:
+
+| Pack | Languages |
+|---|---|
+| Western Europe | French, German, Spanish, Italian, Portuguese, Dutch |
+| Nordic & Baltic | Swedish, Danish, Finnish, Estonian, Latvian, Lithuanian |
+| Central Europe | Polish, Czech, Slovak, Hungarian, Slovenian, Croatian |
+| Eastern Europe & Mediterranean | Russian, Ukrainian, Bulgarian, Romanian, Greek, Turkish |
+| All languages | Every pack, and the languages added later |
+
 ## Use what you make in other apps
 
 Everything the app makes is an ordinary file that works elsewhere:
@@ -79,10 +107,12 @@ Everything the app makes is an ordinary file that works elsewhere:
 - Narrations and audio saved as MP3 or WAV make ready-made voice-overs: drop
   them into videos, slide presentations, podcasts, training courses,
   e-learning and announcements
+- Translations saved as ePub open in [eBook AI Reader](../ebook-ai-reader/)
+  and any other ePub reader
 - Voice files work in eBook AI Reader and in any other app that supports
   Pocket TTS voices
 
-Please make sure you have the right to use the text you narrate.
+Please make sure you have the right to use the text you narrate or translate.
 
 ## Start with 34 sample voices
 
@@ -111,6 +141,8 @@ Please make sure you have the right to use the text you narrate.
 
 - Narrate: audiobooks and voice-overs from any text, with narrators in 31
   languages and studio quality (see above)
+- Translate whole books with a translation pack (packs are separate one-off
+  purchases)
 - Save as audio: save what a voice says as an MP3 or WAV file, for videos,
   voice-overs and podcasts
 - As many voices of your own as you like
@@ -146,7 +178,8 @@ The app asks you to confirm this each time you add a voice or audio.
 
 Voice cloning uses Pocket TTS by Kyutai (CC BY 4.0). Optional narrators:
 Supertonic 3 by Supertone (code MIT, model OpenRAIL-M) and Chatterbox Turbo
-by Resemble AI (MIT). Sample voices from the VCTK Corpus (University of
+by Resemble AI (MIT). Translation: OPUS-MT by the University of Helsinki
+(CC BY 4.0). Sample voices from the VCTK Corpus (University of
 Edinburgh), Alba MacKenna and the Kyutai Unmute Voice Donation Project.
 
 [Privacy policy](privacy.html) · [Support](../support.html) · [Contact](../contact.html) ·

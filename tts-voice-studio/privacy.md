@@ -77,14 +77,15 @@ the app.
 | Hugging Face (huggingface.co) | Once, if you download the Supertonic narrators (other languages) or Studio quality (Chatterbox Turbo) on the Models page |
 | Hugging Face (huggingface.co) | Once for each translation model you download on the Models page (Translation), if you use Translate |
 | GitHub (github.com) | Once, when you download the transcription model (Whisper), if you use Transcribe |
-| Microsoft Store | To buy Pro, or check whether it is unlocked |
+| Microsoft Store | To buy Pro or translation packs, or check which are unlocked |
 | apps.cwink.com, in your web browser | Only when you choose Privacy policy, Support or More apps |
 
 ## Purchases
 
-TTS Voice Studio Pro is a one-off purchase made through the Microsoft
-Store. The store handles the payment; we never see your payment details.
-The app only learns whether Pro is unlocked.
+TTS Voice Studio Pro and the translation packs are one-off purchases made
+through the Microsoft Store. The store handles the payment; we never see
+your payment details. The app only learns whether Pro and each pack are
+unlocked.
 
 ## Children
 
