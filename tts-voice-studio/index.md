@@ -95,7 +95,7 @@ six languages both ways, bought once in the app:
 | Nordic & Baltic | Swedish, Danish, Finnish, Estonian, Latvian, Lithuanian |
 | Central Europe | Polish, Czech, Slovak, Hungarian, Slovenian, Croatian |
 | Eastern Europe & Mediterranean | Russian, Ukrainian, Bulgarian, Romanian, Greek, Turkish |
-| All languages | Every pack, and the languages added later |
+| All languages | Every pack, and the languages added later (costs less if you already own some packs) |
 
 ## Use what you make in other apps
 
