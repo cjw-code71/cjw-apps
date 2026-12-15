@@ -10,7 +10,7 @@ description: "Audiobook player for big collections: streams from OneDrive, reads
 **All your audiobooks in one place — streamed straight from your cloud.**
 
 Audiobook Library brings together the audiobooks on your phone or PC and in
-your OneDrive (and Google Drive, through Google's own app), and plays them without downloading whole
+your OneDrive (and Google Drive, pCloud or Nextcloud, through their own apps), and plays them without downloading whole
 books first. Built for big collections: thousands of books, tens of
 thousands of files. For Android and Windows.
 
@@ -44,7 +44,7 @@ Windows, with free LibriVox audiobooks.
 
 ## Your library, sorted for you
 
-- Add a folder (Google Drive too, through Google's own app) or connect
+- Add a folder (Google Drive, pCloud or Nextcloud too, through their own apps) or connect
   OneDrive: books are found
   automatically. A folder of MP3s becomes one book, each M4B is a book, and
   CD and disc folders are merged
@@ -91,7 +91,7 @@ No subscription: try it free for 7 days, then buy it once in the app.
 ## Private by design
 
 No account, no ads, no tracking. You sign in to Microsoft on its own
-page (Google Drive works through Google's own app), and your files are only changed when you ask.
+page (Google Drive, pCloud and Nextcloud work through their own apps), and your files are only changed when you ask.
 
 [Privacy policy](privacy.html) · [Support](../support.html) · [Contact](../contact.html) ·
 [All apps](../)

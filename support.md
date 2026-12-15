@@ -24,9 +24,9 @@ Please say which app and whether you use Android or Windows.
 <summary>Do I need an account?</summary>
 
 No. The apps have no accounts with us. To use OneDrive you sign in to
-Microsoft on its own page. For Google Drive, use Google's own app (the
-Google Drive app on Android, or Google Drive for desktop on Windows) and add
-its folder in the app.
+Microsoft on its own page. For Google Drive, pCloud or Nextcloud, use their
+own app (for Google Drive: the Google Drive app on Android, or Google Drive
+for desktop on Windows) and add its folder in the app.
 
 </details>
 <details markdown="1">

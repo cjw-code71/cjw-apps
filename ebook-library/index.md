@@ -45,8 +45,8 @@ Windows, with free classics from Project Gutenberg.
 - ePub, Kindle (MOBI, AZW, AZW3, without DRM), PDF, FB2, Word (DOCX), RTF,
   text and HTML
 - Add single books, whole folders (kept up to date), or books from
-  OneDrive; Google Drive through the Google Drive app (Android) or Google
-  Drive for desktop (Windows)
+  OneDrive; Google Drive, pCloud and Nextcloud through their own apps (add
+  the folder you keep your books in)
 - Open a book from your file manager or browser with "Open with"
 - Free books: Project Gutenberg, Wikisource, Standard Ebooks, and your own
   OPDS catalogues such as Calibre
@@ -80,7 +80,7 @@ No subscription: try it free for 7 days, then buy it once in the app.
 ## Private by design
 
 No account, no ads, no tracking. You sign in to Microsoft on its own
-page (Google Drive works through Google's own app), and your books and reading stay on your device.
+page (Google Drive, pCloud and Nextcloud work through their own apps), and your books and reading stay on your device.
 
 [Privacy policy](privacy.html) · [Support](../support.html) · [Contact](../contact.html) ·
 [All apps](../)
