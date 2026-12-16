@@ -58,6 +58,12 @@ Windows, with free classics from Project Gutenberg.
   offline: the natural voice, and My voices, with six included English voices
   (UK, US and Australian, female and male) or ones you make yourself with
   [TTS Voice Studio](../tts-voice-studio/) on Windows
+- The natural voice reads 31 languages, each book in its own language (or
+  the one you choose for that book): Arabic, Bulgarian, Croatian, Czech,
+  Danish, Dutch, English, Estonian, Finnish, French, German, Greek, Hindi,
+  Hungarian, Indonesian, Italian, Japanese, Korean, Latvian, Lithuanian,
+  Polish, Portuguese, Romanian, Russian, Slovak, Slovenian, Spanish,
+  Swedish, Turkish, Ukrainian and Vietnamese. My voices read English
 - [Hear the six included voices](voices.html)
 - Highlights the sentence being read
 - Sleep timer, lock-screen and headphone controls
@@ -74,7 +80,7 @@ Windows, with free classics from Project Gutenberg.
 
 ## Pro (one-off purchase, try it free for 7 days)
 
-- The natural voice and My voices
+- The natural voice (31 languages) and My voices
 - Edit a book's details and cover, find details online, and edit several
   books together
 - Save details back into your original files, on your device or in the
