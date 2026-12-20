@@ -6,7 +6,7 @@ description: "Audiobook Library, eBook AI Reader, eBook Library and TTS Voice St
 <div class="hero">
   <div class="brand-panel"><img src="../assets/brand/cjw-entertainment-logo.svg" alt="CJW Entertainment" width="245" height="80"></div>
   <h1>Apps for people with a lot of books</h1>
-  <p>On Windows, with Android coming soon (in testing now). No accounts, no ads, no tracking: your library stays on your device.</p>
+  <p>On Windows, with Android coming soon (testing finished, waiting for Google's approval). No accounts, no ads, no tracking: your library stays on your device.</p>
   <p>Free to start, with an optional one-off Pro purchase in each app: no subscriptions. Your books from OneDrive,
   Google Drive (through Google's own app) or your device, plus free classics from LibriVox and Project Gutenberg, and your own Calibre
   catalogue.</p>

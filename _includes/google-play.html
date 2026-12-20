@@ -1,6 +1,6 @@
 {%- comment -%}
 Google Play for one app: include.app = audiobook-library | ebook-ai-reader | ebook-library; include.name = its name;
-include.style = card | line. Published (url set): a Google Play button. In Google's closed test: "in testing", and an
+include.style = card | line. stage (in _config.yml) = test | review. Published (url set): a Google Play button. In Google's closed test: "in testing", and an
 email to CJW Apps asking to be added as a tester (the owner adds them in Play Console and sends the test link).
 {%- endcomment -%}
 {%- assign gp = site.google_play[include.app] -%}
@@ -8,6 +8,11 @@ email to CJW Apps asking to be added as a tester (the owner adds them in Play Co
 {%- if gp.url != "" -%}
   {%- if include.style == "line" -%}<a href="{{ gp.url }}">Google Play</a>
   {%- else -%}<a class="btn" href="{{ gp.url }}">Google Play</a>{%- endif -%}
+{%- elsif gp.stage == "review" and include.style == "line" -%}
+testing finished, coming soon to Google Play (waiting for Google's approval). Want it now? <a href="{{ ask }}">Email us for early access</a> and we'll send you the test link
+{%- elsif gp.stage == "review" -%}
+<span class="badge">Google Play: coming soon</span>
+      <a class="btn ghost" href="{{ ask }}">Email for early access</a>
 {%- elsif include.style == "line" -%}
 in testing on Google Play: <a href="{{ ask }}">email us to join the test</a> and we'll send you the link
 {%- else -%}
