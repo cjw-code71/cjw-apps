@@ -1,12 +1,12 @@
 ---
 title: CJW Apps - Audiobook and eBook Apps for Android and Windows
-description: "Audiobook Library, eBook AI Reader, eBook Library and TTS Voice Studio: free to start, one-off Pro, no subscriptions, no ads. Windows now, Android coming soon."
+description: "Audiobook Library, eBook AI Reader, eBook Library and TTS Voice Studio: free to start, one-off Pro, no subscriptions, no ads. Windows and Android (eBook Library coming soon to Android)."
 ---
 
 <div class="hero">
   <div class="brand-panel"><img src="../assets/brand/cjw-entertainment-logo.svg" alt="CJW Entertainment" width="245" height="80"></div>
   <h1>Apps for people with a lot of books</h1>
-  <p>On Windows, with Android coming soon (testing finished, waiting for Google's approval). No accounts, no ads, no tracking: your library stays on your device.</p>
+  <p>On Windows and Android (eBook Library is coming soon to Android). No accounts, no ads, no tracking: your library stays on your device.</p>
   <p>Free to start, with an optional one-off Pro purchase in each app: no subscriptions. Your books from OneDrive,
   Google Drive (through Google's own app) or your device, plus free classics from LibriVox and Project Gutenberg, and your own Calibre
   catalogue.</p>
@@ -18,7 +18,7 @@ description: "Audiobook Library, eBook AI Reader, eBook Library and TTS Voice St
       <img class="app-icon" src="../assets/icons/audiobook-library.png" alt="" width="56" height="56">
       <div>
         <h2><a href="../audiobook-library/">Audiobook Library</a></h2>
-        <div class="platform">Windows · Android coming soon</div>
+        <div class="platform">Windows · Android</div>
       </div>
     </div>
     <a href="../audiobook-library/"><img class="card-shot" src="../assets/screenshots/audiobook-library/player.png" alt="Audiobook Library's player" loading="lazy" width="700" height="450"></a>
@@ -37,7 +37,7 @@ description: "Audiobook Library, eBook AI Reader, eBook Library and TTS Voice St
       <img class="app-icon" src="../assets/icons/ebook-ai-reader.png" alt="" width="56" height="56">
       <div>
         <h2><a href="../ebook-ai-reader/">eBook AI Reader</a></h2>
-        <div class="platform">Windows · Android coming soon</div>
+        <div class="platform">Windows · Android</div>
       </div>
     </div>
     <a href="../ebook-ai-reader/"><img class="card-shot" src="../assets/screenshots/ebook-ai-reader/reader.png" alt="eBook AI Reader reading a book aloud" loading="lazy" width="700" height="450"></a>

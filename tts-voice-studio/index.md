@@ -21,7 +21,7 @@ audiobooks and voice-overs, right on your PC.**
 
 TTS Voice Studio is the companion app to [eBook AI Reader](../ebook-ai-reader/).
 Create the voices you want your books read in, then hear them in eBook AI
-Reader on your PC (and on Android, coming soon). For Windows.
+Reader on your PC (and on Android). For Windows.
 
 ## Get it
 

@@ -12,7 +12,7 @@ description: "Privacy-first apps from CJW Apps: audiobook and ebook apps with of
   <div class="card">
     <div class="division"><img src="assets/brand/cjw-entertainment-icon.svg" alt="" width="44" height="44"><p class="eyebrow">Entertainment</p></div>
     <h2><a href="entertainment/">For people with a lot of books</a></h2>
-    <p>Audiobooks and ebooks on Windows, with Android coming soon. Your library stays on your device.</p>
+    <p>Audiobooks and ebooks on Windows and Android. Your library stays on your device.</p>
     <div class="app-list">
       <div class="icon-row"><a href="audiobook-library/"><img src="assets/icons/audiobook-library.png" alt="" width="30" height="30">Audiobook Library</a></div>
       <p class="app-note">Your audiobooks from OneDrive, Google Drive or your device, with a player made for audiobooks.</p>
@@ -23,7 +23,7 @@ description: "Privacy-first apps from CJW Apps: audiobook and ebook apps with of
       <div class="icon-row"><a href="tts-voice-studio/"><img src="assets/icons/tts-voice-studio.png" alt="" width="30" height="30">TTS Voice Studio</a></div>
       <p class="app-note">Make your own voices, and turn books and any text into audiobooks, on your PC (Windows).</p>
     </div>
-    <p class="platform">Windows · Android coming soon · Free to start, optional one-off Pro</p>
+    <p class="platform">Windows · Android (eBook Library coming soon) · Free to start, optional one-off Pro</p>
     <div class="card-actions"><a class="btn" href="entertainment/">See the Entertainment apps</a></div>
   </div>
   <div class="card">

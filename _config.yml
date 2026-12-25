@@ -41,11 +41,11 @@ defaults:
 google_play:
   audiobook-library:
     package: com.cjwcode.audiobooklibrary
-    url: ""
+    url: "https://play.google.com/store/apps/details?id=com.cjwcode.audiobooklibrary"
     stage: review
   ebook-ai-reader:
     package: com.cjwcode.ebookaireader
-    url: ""
+    url: "https://play.google.com/store/apps/details?id=com.cjwcode.ebookaireader"
     stage: review
   ebook-library:
     package: com.cjwcode.ebooklibrary

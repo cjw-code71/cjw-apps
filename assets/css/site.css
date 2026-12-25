@@ -177,4 +177,5 @@ tr:last-child td { border-bottom: 0; }
 /* Microsoft's official Store badge (_includes/ms-store.html), sized to sit beside the buttons */
 .store-badge { display: inline-flex; line-height: 0; border-radius: 8px; }
 .store-badge img { height: 44px; width: auto; }
+.store-badge.gp img { height: 64px; margin: -10px -10px; }
 .store-badge:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }

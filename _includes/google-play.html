@@ -1,13 +1,13 @@
 {%- comment -%}
 Google Play for one app: include.app = audiobook-library | ebook-ai-reader | ebook-library; include.name = its name;
-include.style = card | line. stage (in _config.yml) = test | review. Published (url set): a Google Play button. In Google's closed test: "in testing", and an
+include.style = card | line. stage (in _config.yml) = test | review. Published (url set): Google's "Get it on Google Play"
+badge (Google's own image; its padding is built in, hence the bigger height and negative margin in .store-badge.gp). In Google's closed test: "in testing", and an
 email to CJW Apps asking to be added as a tester (the owner adds them in Play Console and sends the test link).
 {%- endcomment -%}
 {%- assign gp = site.google_play[include.app] -%}
 {%- capture ask -%}mailto:{{ site.email }}?subject=Android%20test%3A%20{{ include.name | url_encode }}&body=Please%20add%20me%20to%20the%20Android%20test.%0A%0AThe%20email%20address%20I%20use%20for%20Google%20Play%3A%20{%- endcapture -%}
 {%- if gp.url != "" -%}
-  {%- if include.style == "line" -%}<a href="{{ gp.url }}">Google Play</a>
-  {%- else -%}<a class="btn" href="{{ gp.url }}">Google Play</a>{%- endif -%}
+<a class="store-badge gp" href="{{ gp.url }}" title="{{ include.name }} on Google Play"><img src="https://play.google.com/intl/en_gb/badges/static/images/badges/en_badge_web_generic.png" alt="Get {{ include.name }} on Google Play" width="165" height="64"></a>
 {%- elsif gp.stage == "review" and include.style == "line" -%}
 testing finished, coming soon to Google Play (waiting for Google's approval). Want it now? <a href="{{ ask }}">Email us for early access</a> and we'll send you the test link
 {%- elsif gp.stage == "review" -%}
