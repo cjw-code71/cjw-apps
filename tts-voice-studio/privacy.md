@@ -76,7 +76,7 @@ the app.
 | Hugging Face (huggingface.co) | Once, when you download the voice model (Pocket TTS) |
 | Hugging Face (huggingface.co) | Once, if you download the Supertonic narrators (other languages) or Studio quality (Chatterbox Turbo) on the Models page |
 | Hugging Face (huggingface.co) | Once for each translation model you download on the Models page (Translation), if you use Translate |
-| GitHub (github.com) | Once, when you download the transcription model (Whisper), if you use Transcribe |
+| Hugging Face (huggingface.co) | Once, when you download the transcription model (Whisper), if you use Transcribe. Versions up to 1.4.4 get it from GitHub (github.com) |
 | Microsoft Store | To buy Pro or translation packs, or check which are unlocked |
 | apps.cwink.com, in your web browser | Only when you choose Privacy policy, Support or More apps |
 
