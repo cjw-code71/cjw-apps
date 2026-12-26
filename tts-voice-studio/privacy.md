@@ -7,7 +7,7 @@ description: "TTS Voice Studio privacy policy: your recordings, voices and text 
 
 # TTS Voice Studio — Privacy Policy
 
-*CJW Apps · Last updated 13 December 2026*
+*CJW Apps · Last updated 26 December 2026*
 
 TTS Voice Studio is a Windows app for making text-to-speech voices and
 turning text into audio, and the companion app to eBook AI Reader. This policy explains what the app

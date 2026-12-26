@@ -95,7 +95,7 @@ six languages both ways, bought once in the app:
 | Nordic & Baltic | Swedish, Danish, Finnish, Estonian, Latvian, Lithuanian |
 | Central Europe | Polish, Czech, Slovak, Hungarian, Slovenian, Croatian |
 | Eastern Europe & Mediterranean | Russian, Ukrainian, Bulgarian, Romanian, Greek, Turkish |
-| All languages | Every pack, and the languages added later (costs less if you already own some packs) |
+| All Quick and Natural languages | All the packs above (Quick translation), plus Natural, a more natural translation, and the Asia & Middle East pack when they arrive, at no extra cost (costs less if you already own some packs) |
 
 ## Use what you make in other apps
 
@@ -112,7 +112,10 @@ Everything the app makes is an ordinary file that works elsewhere:
 - Voice files work in eBook AI Reader and in any other app that supports
   Pocket TTS voices
 
-Please make sure you have the right to use the text you narrate or translate.
+Only narrate or translate works you have the right to use: your own writing,
+works that are out of copyright (such as free classics), or works you have
+permission for. Buying an ebook doesn't by itself give you the right to
+translate it or share an audiobook of it.
 
 ## Start with 34 sample voices
 
