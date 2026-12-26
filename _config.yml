@@ -49,7 +49,7 @@ google_play:
     stage: review
   ebook-library:
     package: com.cjwcode.ebooklibrary
-    stage: review
+    stage: test
     url: ""
 
 # Paddle (selling the ITAM Download version's licence keys). "sandbox" while testing with test cards; at go-live set
